@@ -1,4 +1,20 @@
 ****************************************************************************************************
+15/12/2026 06:25 - RolemIAster: de la Qwen 3.5 la Qwen 3.8 a comunității - Beta_v064
+****************************************************************************************************
+- What's New (RO):
+  De la ultima actualizare, **am refăcut din temelii motorul RolemIAster** și am făcut **sute de mici modificări**. Una e ca o scenă să sune bine; alta e ca jocul să facă ceea ce tocmai a povestit. Aici am intervenit cel mai mult.
+  
+  Pentru a găsi problemele, **am pus mai multe modele de IA de ultimă generație să joace**. Au luat decizii, au intrat în bucluc și mi-au lăsat destul de mult de lucru. Să văd în ce punct o lua jocul razna m-a ajutat să găsesc cauza unor probleme care nu se rezolvau schimbând câteva replici.
+  
+  - 🎲 **De la Qwen 3.5 la Qwen 3.8 a comunității.** Am actualizat modelul care conduce sesiunile de joc local. Sunt disponibile în continuare versiunile de 2B, 4B și 9B.
+  - **O aventură care nu pornește nu rămâne începută pe jumătate.** Jocul continuă să răspundă în timp ce pregătește prima scenă. Dacă nu reușește să o pornească, nu lasă în urmă o partidă creată pe jumătate.
+  - **Dacă încărcarea eșuează, continui de unde ai rămas.** Dacă încerci să deschizi altă partidă și ceva nu merge bine, partida pe care o aveai deschisă rămâne acolo.
+  - **Poți anula așteptarea IA-ului** fără să închizi jocul.
+  - **Fișa păstrează distribuția abilităților.** Am corectat și situațiile în care un implant de rezervă era considerat ca și cum l-ai fi purtat.
+  - **Dacă înțelegerea nu se încheie, nu plătești.** Cumpărăturile, reparațiile și implanturile nu ar trebui să te mai lase fără bani și fără ceea ce ai convenit atunci când tranzacția eșuează.
+  - **Narațiunea nu-ți mută fișa prin magie.** Dacă directorul încearcă să-ți trimită personajul într-un loc care nu există, jocul respinge mutarea.
+
+****************************************************************************************************
 10/05/2026 02:24 - Test de larga duración: acciones conectadas a mecánicas reales - Beta_v063
 ****************************************************************************************************
 - What's New (RO):

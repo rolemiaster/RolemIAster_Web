@@ -1,4 +1,20 @@
 ****************************************************************************************************
+15/12/2026 06:25 - RolemIAster: Qwen 3.5-től a közösségi Qwen 3.8-ig - Beta_v064
+****************************************************************************************************
+- What's New (HU):
+  Az előző frissítés óta **alaposan átdolgoztam a RolemIAster motorját**, és **több száz kisebb változtatást** hajtottam végre. Az egy dolog, hogy jól hangzik egy jelenet; az viszont más, hogy a játék azt teszi-e, amiről épp mesélt. Ezen a téren nyúltam bele a legtöbbet.
+  
+  A hibák felderítéséhez **több csúcskategóriás MI-modellt is leültettem játszani**. Döntéseket hoztak, bajba keveredtek, és bőven adtak nekem munkát. Amikor láttam, hol siklott félre egy játékmenet, a hibák gyökeréig tudtam visszamenni – ezeket néhány mondat átírásával nem lehetett volna orvosolni.
+  
+  - 🎲 **Qwen 3.5-től a közösségi Qwen 3.8-ig.** Frissítettem a helyben futó játékmenetet vezérlő modellt. A 2B, 4B és 9B méret továbbra is elérhető.
+  - **A félbemaradt kaland nem marad félbe.** A játék továbbra is reagál, amíg előkészíti az első jelenetet. Ha nem tudja elindítani, nem hagy maga után egy félig létrehozott játékot.
+  - **Ha a betöltés nem sikerül, ott folytathatod, ahol abbahagytad.** Ha megpróbálsz megnyitni egy másik játékot, de valami félresikerül, a jelenleg megnyitott játékod megmarad.
+  - **Megszakíthatod a várakozást az MI-re** anélkül, hogy bezárnád a játékot.
+  - **A karakterlap megőrzi a képességek elosztását.** Javítottam azokat az eseteket is, amikor egy tartalék implantátum úgy számított, mintha viselnéd.
+  - **Ha az üzlet nem jön létre, nem is kell fizetned.** Vásárlás, javítás és implantátum beszerzése esetén hiba miatt többé nem maradhatsz pénz és a kialkudott áru nélkül.
+  - **A narráció nem varázsütésre mozgatja a karakteredet.** Ha a játékmester olyan helyre küldi a karakteredet, amely nem létezik, a játék elutasítja a lépést.
+
+****************************************************************************************************
 10/05/2026 02:24 - Testeo prolongado: acciones conectadas a mecánicas reales - Beta_v063
 ****************************************************************************************************
 - What's New (HU):

@@ -1,4 +1,20 @@
 ****************************************************************************************************
+15/12/2026 06:25 - RolemIAster: van Qwen 3.5 naar Qwen 3.8 van de community - Beta_v064
+****************************************************************************************************
+- What's New (NL):
+  Sinds de laatste update heb ik **de engine van RolemIAster van top tot teen vernieuwd** en **honderden kleine aanpassingen** gedaan. Een scène die goed klinkt is één ding; iets anders is dat de game ook doet wat hij net heeft verteld. Daar heb ik de meeste aandacht aan besteed.
+  
+  Om bugs op te sporen, **heb ik verschillende AI-modellen van de nieuwste generatie laten spelen**. Ze namen beslissingen, raakten in de problemen en bezorgden me meer dan genoeg werk. Door te zien waar een spel misliep, kon ik de oorzaak achterhalen van fouten die je niet oplost door een paar zinnen te veranderen.
+  
+  - 🎲 **Van Qwen 3.5 naar Qwen 3.8 van de community.** Ik heb het model bijgewerkt dat lokale spelsessies leidt. De formaten 2B, 4B en 9B zijn behouden.
+  - **Een avontuur dat niet start, blijft niet half aangemaakt achter.** De game blijft reageren terwijl de eerste scène wordt voorbereid. Lukt het niet om die te starten, dan blijft er geen half aangemaakt spel achter.
+  - **Als het laden mislukt, kun je verder waar je was.** Als je een ander spel probeert te openen en er iets misgaat, blijft het spel dat je open had gewoon beschikbaar.
+  - **Je kunt het wachten op de AI annuleren** zonder de game af te sluiten.
+  - **Je personageblad behoudt de verdeling van vaardigheden.** Ook heb ik gevallen opgelost waarin een reserve-implantaat meetelde alsof je het droeg.
+  - **Als de deal niet doorgaat, wordt er niets in rekening gebracht.** Aankopen, reparaties en implantaten zouden je niet langer zonder geld én zonder het afgesproken resultaat moeten achterlaten wanneer de transactie mislukt.
+  - **Het verhaal verplaatst je personage niet zomaar.** Stuurt de spelleider je personage naar een plek die niet bestaat, dan weigert de game die verplaatsing.
+
+****************************************************************************************************
 10/05/2026 02:24 - Test de juego largos: acciones conectadas a mecánicas reales - Beta_v063
 ****************************************************************************************************
 - What's New (NL):

@@ -1,4 +1,20 @@
 ****************************************************************************************************
+15/12/2026 06:25 - RolemIAster: von Qwen 3.5 zu Qwen 3.8 aus der Community - Beta_v064
+****************************************************************************************************
+- What's New (DE):
+  Seit dem letzten Update habe ich **die Engine von RolemIAster von Grund auf überarbeitet** und **Hunderte kleiner Änderungen** vorgenommen. Eine Szene kann sich gut anhören – aber etwas anderes ist es, wenn das Spiel auch tut, was es gerade erzählt hat. Genau dort habe ich am meisten Hand angelegt.
+  
+  Um die Fehler zu finden, **habe ich mehrere hochmoderne KI-Modelle spielen lassen**. Sie trafen Entscheidungen, gerieten in Schwierigkeiten und bescherten mir reichlich Arbeit. Zu sehen, an welcher Stelle ein Spieldurchlauf aus dem Ruder lief, half mir, die Ursache von Fehlern zu finden, die sich nicht durch das Ändern ein paar Sätze beheben ließen.
+  
+  - 🎲 **Von Qwen 3.5 zu Qwen 3.8 aus der Community.** Ich habe das Modell aktualisiert, das lokal die Spielrunden leitet. Die Größen 2B, 4B und 9B bleiben erhalten.
+  - **Ein Abenteuer, das nicht startet, bleibt nicht halbfertig zurück.** Das Spiel reagiert weiter, während es die erste Szene vorbereitet. Wenn es nicht gelingt, sie zu starten, bleibt kein halb erstellter Spieldurchlauf zurück.
+  - **Wenn das Laden fehlschlägt, machst du dort weiter, wo du warst.** Wenn du versuchst, einen anderen Spieldurchlauf zu laden und etwas schiefgeht, bleibt der bisher geöffnete erhalten.
+  - **Du kannst die Wartezeit auf die KI abbrechen**, ohne das Spiel zu schließen.
+  - **Dein Charakterbogen behält die Verteilung der Fähigkeiten bei.** Außerdem habe ich Fälle behoben, in denen ein Ersatzimplantat so gezählt wurde, als hättest du es eingesetzt.
+  - **Wenn der Handel nicht zustande kommt, wird dir nichts berechnet.** Käufe, Reparaturen und Implantate sollten dich nicht länger um dein Geld und das Vereinbarte bringen, wenn die Transaktion fehlschlägt.
+  - **Die Erzählung bewegt deinen Charakter nicht wie von Zauberhand.** Wenn die Spielleitung deine Figur an einen Ort schickt, den es nicht gibt, lehnt das Spiel diese Bewegung ab.
+
+****************************************************************************************************
 10/05/2026 02:24 - Lange Playtests: Aktionen, die mit echten Mechaniken verbunden sind - Beta_v063
 ****************************************************************************************************
 - What's New (DE):

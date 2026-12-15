@@ -1,4 +1,20 @@
 ****************************************************************************************************
+15/12/2026 06:25 - RolemIAster: da Qwen 3.5 a Qwen 3.8 della community - Beta_v064
+****************************************************************************************************
+- What's New (IT):
+  Dall’ultimo aggiornamento ho **rinnovato da cima a fondo il motore di RolemIAster** e apportato **centinaia di piccole modifiche**. Una cosa è che una scena suoni bene; un’altra è che il gioco faccia ciò che ha appena raccontato. È lì che ho messo mano più di tutto.
+  
+  Per trovare i problemi, **ho messo diversi modelli di IA all’avanguardia a giocare**. Hanno preso decisioni, si sono cacciati nei guai e mi hanno lasciato un bel po’ di lavoro. Vedere in quale momento una partita deragliava mi ha permesso di risalire alla causa di problemi che non si risolvevano cambiando qualche frase.
+  
+  - 🎲 **Da Qwen 3.5 a Qwen 3.8 della community.** Ho aggiornato il modello che gestisce le partite in locale. Sono disponibili le stesse dimensioni: 2B, 4B e 9B.
+  - **Se un’avventura non parte, non resta a metà.** Il gioco continua a rispondere mentre prepara la prima scena. Se non riesce ad avviarla, non lascia una partita creata a metà.
+  - **Se il caricamento fallisce, riprendi da dove eri.** Se provi ad aprire un’altra partita e qualcosa va storto, quella che avevi aperta resta lì.
+  - **Puoi annullare l’attesa dell’IA** senza chiudere il gioco.
+  - **La scheda mantiene la distribuzione delle abilità.** Ho anche corretto alcuni casi in cui un impianto di riserva veniva conteggiato come se lo avessi installato.
+  - **Se l’accordo non va a buon fine, non ti verrà addebitato nulla.** Acquisti, riparazioni e impianti non dovrebbero più lasciarti senza soldi né quanto pattuito quando l’operazione fallisce.
+  - **La narrazione non sposta magicamente il tuo personaggio.** Se il direttore di gioco manda il tuo personaggio in un luogo che non esiste, il gioco rifiuta lo spostamento.
+
+****************************************************************************************************
 10/05/2026 02:24 - Playtest largos: azioni collegate a meccaniche reali - Beta_v063
 ****************************************************************************************************
 - What's New (IT):

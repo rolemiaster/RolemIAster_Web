@@ -1,4 +1,20 @@
 ****************************************************************************************************
+15/12/2026 06:25 - RolemIAster: from Qwen 3.5 to the community's Qwen 3.8 - Beta_v064
+****************************************************************************************************
+- What's New (EN):
+  Since the last update, I’ve **completely overhauled the RolemIAster engine** and made **hundreds of small changes**. It’s one thing for a scene to sound good; it’s another for the game to do what it just described. That’s where I’ve focused most of my work.
+  
+  To find the bugs, **I sat several cutting-edge AI models down to play**. They made decisions, got into trouble, and left me with plenty to work on. Seeing exactly where a playthrough went wrong let me get to the root of bugs that couldn’t be fixed by changing a few lines.
+  
+  - 🎲 **From Qwen 3.5 to the community’s Qwen 3.8.** I’ve updated the model that runs local games. The 2B, 4B, and 9B sizes are still available.
+  - **An adventure that fails to start won’t be left half-created.** The game keeps responding while it prepares the opening scene. If it can’t start the adventure, it won’t leave behind a partially created game.
+  - **If loading fails, you can pick up where you left off.** If you try to open another game and something goes wrong, the one you had open will still be there.
+  - **You can cancel the AI’s response time** without closing the game.
+  - **The character sheet keeps the skill allocation.** I’ve also fixed cases where a spare implant was counted as if you had it installed.
+  - **If a deal doesn’t go through, you won’t be charged.** Purchases, repairs, and implants should no longer leave you out of money and without what you agreed to when a transaction fails.
+  - **The narration won’t magically move your character sheet.** If the game master sends your character somewhere that doesn’t exist, the game rejects the move.
+
+****************************************************************************************************
 10/05/2026 02:24 - Long Playtests: Actions Linked to Real Mechanics - Beta_v063
 ****************************************************************************************************
 - What's New (EN):

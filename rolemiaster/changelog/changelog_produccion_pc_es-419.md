@@ -1,4 +1,20 @@
 ****************************************************************************************************
+15/12/2026 06:25 - RolemIAster: de Qwen 3.5 a Qwen 3.8 de la comunidad - Beta_v064
+****************************************************************************************************
+- What's New (ES-419):
+  Desde la última actualización, he **renovado por completo el motor de RolemIAster** y he hecho **cientos de pequeños cambios**. Una cosa es que una escena suene bien; otra, que el juego haga lo que acaba de contar. Ahí es donde más he trabajado.
+  
+  Para encontrar los fallos, **puse a jugar a varios modelos de IA de última generación**. Tomaron decisiones, se metieron en líos y me dieron trabajo de sobra. Ver en qué punto se torcía una partida me permitió llegar a la raíz de fallos que no se arreglaban cambiando unas cuantas frases.
+  
+  - 🎲 **De Qwen 3.5 a Qwen 3.8 de la comunidad.** He actualizado el modelo que dirige las partidas en local. Se mantienen los tamaños 2B, 4B y 9B.
+  - **Una aventura que no arranca no se queda a medias.** El juego sigue respondiendo mientras prepara la primera escena. Si no logra iniciarla, no deja una partida a medio crear.
+  - **Si falla la carga, sigues donde estabas.** Si intentas abrir otra partida y algo sale mal, la que tenías abierta sigue ahí.
+  - **Puedes cancelar la espera de la IA** sin cerrar el juego.
+  - **La ficha conserva la distribución de habilidades.** También he corregido casos en los que un implante de repuesto acababa contando como si lo llevaras puesto.
+  - **Si el trato no se concreta, no te cobran.** Las compras, las reparaciones y los implantes ya no deberían dejarte sin dinero y sin lo acordado cuando la operación falla.
+  - **La narración no mueve tu ficha por arte de magia.** Si el director envía a tu personaje a un lugar que no existe, el juego rechaza ese movimiento.
+
+****************************************************************************************************
 10/05/2026 02:24 - Pruebas largas: acciones conectadas a mecánicas reales - Beta_v063
 ****************************************************************************************************
 - What's New (ES-419):

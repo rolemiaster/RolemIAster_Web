@@ -1,4 +1,20 @@
 ****************************************************************************************************
+15/12/2026 06:25 - RolemIAster: fra Qwen 3.5 til fællesskabets Qwen 3.8 - Beta_v064
+****************************************************************************************************
+- What's New (DA):
+  Siden den seneste opdatering har jeg **bygget RolemIAsters motor helt om** og foretaget **hundredvis af små ændringer**. Det er én ting, at en scene lyder godt; noget andet er, at spillet gør det, det lige har fortalt. Det er dér, jeg har lagt størstedelen af arbejdet.
+  
+  For at finde fejlene **lod jeg flere af de nyeste AI-modeller spille**. De traf beslutninger, kom i problemer og gav mig masser at tage fat på. Ved at se, hvor et spil gik skævt, kunne jeg finde roden til fejl, som ikke kunne løses ved bare at ændre et par sætninger.
+  
+  - 🎲 **Fra Qwen 3.5 til fællesskabets Qwen 3.8.** Jeg har opdateret modellen, der styrer spil lokalt. Størrelserne 2B, 4B og 9B er stadig tilgængelige.
+  - **Et eventyr, der ikke starter, bliver ikke hængende halvvejs.** Spillet reagerer stadig, mens det forbereder den første scene. Hvis det ikke kan starte eventyret, efterlader det ikke et halvfærdigt spil.
+  - **Hvis indlæsningen mislykkes, fortsætter du, hvor du slap.** Hvis du prøver at åbne et andet spil, og noget går galt, bliver det spil, du havde åbent, liggende.
+  - **Du kan annullere AI'ens ventetid** uden at lukke spillet.
+  - **Karakterarket bevarer fordelingen af færdigheder.** Jeg har også rettet tilfælde, hvor et reserveimplantat blev talt med, som om du havde det på.
+  - **Hvis handlen ikke går igennem, bliver du ikke opkrævet.** Køb, reparationer og implantater burde ikke længere efterlade dig uden penge og uden det aftalte, hvis handlen mislykkes.
+  - **Fortællingen flytter ikke din karakter ved et trylleslag.** Hvis spillederen sender din karakter hen til et sted, der ikke findes, afviser spillet bevægelsen.
+
+****************************************************************************************************
 10/05/2026 02:24 - Test de juego prolongados: acciones conectadas a mecánicas reales - Beta_v063
 ****************************************************************************************************
 - What's New (DA):

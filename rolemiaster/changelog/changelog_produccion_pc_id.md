@@ -1,4 +1,20 @@
 ****************************************************************************************************
+15/12/2026 06:25 - RolemIAster: dari Qwen 3.5 ke Qwen 3.8 komunitas - Beta_v064
+****************************************************************************************************
+- What's New (ID):
+  Sejak pembaruan terakhir, saya **merombak total mesin RolemIAster** dan membuat **ratusan perubahan kecil**. Adegan yang terdengar bagus itu satu hal; memastikan game melakukan apa yang baru saja diceritakannya itu hal lain. Di situlah saya paling banyak berbenah.
+  
+  Untuk menemukan masalahnya, **saya mengajak beberapa model AI terbaru bermain**. Mereka membuat keputusan, terjerat masalah, dan memberi saya banyak pekerjaan. Melihat di titik mana permainan mulai kacau membantu saya menemukan akar masalah yang tidak bisa dibereskan hanya dengan mengubah beberapa kalimat.
+  
+  - 🎲 **Dari Qwen 3.5 ke Qwen 3.8 komunitas.** Saya memperbarui model yang menjalankan permainan secara lokal. Ukuran 2B, 4B, dan 9B tetap tersedia.
+  - **Petualangan yang gagal dimulai tidak akan dibiarkan setengah jalan.** Game tetap merespons saat menyiapkan adegan pertama. Jika gagal memulainya, game tidak akan membuat permainan yang belum selesai.
+  - **Jika pemuatan gagal, kamu tetap berada di tempat semula.** Jika kamu mencoba membuka permainan lain dan terjadi masalah, permainan yang sedang terbuka tetap ada.
+  - **Kamu bisa membatalkan penantian AI** tanpa menutup game.
+  - **Lembar karakter tetap mempertahankan pembagian kemampuan.** Saya juga memperbaiki beberapa kasus ketika implan cadangan terhitung seolah-olah sedang kamu kenakan.
+  - **Jika transaksi tidak selesai, kamu tidak akan dikenai biaya.** Pembelian, perbaikan, dan implan seharusnya tidak lagi membuatmu kehilangan uang tanpa mendapatkan barang atau layanan yang disepakati saat transaksi gagal.
+  - **Narasi tidak bisa memindahkan karaktermu begitu saja.** Jika direktur mengirim karaktermu ke tempat yang tidak ada, game akan menolak perpindahan itu.
+
+****************************************************************************************************
 10/05/2026 02:24 - Playtests largos: acciones conectadas a mecánicas reales - Beta_v063
 ****************************************************************************************************
 - What's New (ID):

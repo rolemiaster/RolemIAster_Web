@@ -1,4 +1,20 @@
 ****************************************************************************************************
+15/12/2026 06:25 - RolemIAster: od Qwen 3.5 ke komunitnímu Qwen 3.8 - Beta_v064
+****************************************************************************************************
+- What's New (CS):
+  Od poslední aktualizace jsem **kompletně přepracoval engine RolemIAsteru** a provedl **stovky drobných změn**. Jedna věc je, aby scéna zněla dobře; druhá, aby hra skutečně udělala to, co právě popsala. Právě na tom jsem zapracoval nejvíc.
+  
+  Abych našel chyby, **nechal jsem několik nejnovějších modelů AI hrát**. Rozhodovaly se, dostávaly se do potíží a zanechaly mi spoustu práce. Když jsem viděl, v jakém okamžiku se hra pokazila, mohl jsem se dostat ke kořenům chyb, které nešlo opravit pouhou úpravou pár vět.
+  
+  - 🎲 **Od Qwen 3.5 ke komunitnímu Qwen 3.8.** Aktualizoval jsem model, který řídí místní hry. Velikosti 2B, 4B a 9B zůstávají.
+  - **Dobrodružství, které se nespustí, nezůstane napůl rozehrané.** Hra dál reaguje, zatímco připravuje první scénu. Pokud se ji nepodaří spustit, nezůstane po ní napůl vytvořená hra.
+  - **Když se načítání nezdaří, pokračuješ tam, kde jsi skončil.** Pokud se pokusíš otevřít jinou hru a něco se pokazí, ta dosud otevřená zůstane k dispozici.
+  - **Můžeš zrušit čekání na AI** bez zavření hry.
+  - **Karta postavy zachovává rozdělení dovedností.** Opravil jsem také případy, kdy se náhradní implantát počítal, jako bys ho měl nasazený.
+  - **Když se dohoda neuzavře, nic ti nenaúčtují.** Nákupy, opravy a implantáty by tě už neměly připravit o peníze i o to, na čem jste se dohodli, když transakce selže.
+  - **Vyprávění nehýbe tvou postavou jako kouzlem.** Pokud tě vypravěč pošle na místo, které neexistuje, hra tento pohyb odmítne.
+
+****************************************************************************************************
 10/05/2026 02:24 - Testy hráčů: propojené akce s reálnými mechanikami - Beta_v063
 ****************************************************************************************************
 - What's New (CS):

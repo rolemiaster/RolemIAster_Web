@@ -1,4 +1,20 @@
 ****************************************************************************************************
+15/12/2026 06:25 - RolemIAster : de Qwen 3.5 à Qwen 3.8 de la communauté - Beta_v064
+****************************************************************************************************
+- What's New (FR):
+  Depuis la dernière mise à jour, j’ai **entièrement remanié le moteur de RolemIAster** et apporté **des centaines de petits changements**. Une scène peut être bien racontée, mais encore faut-il que le jeu fasse ce qu’il vient de décrire. C’est là que j’ai concentré mes efforts.
+  
+  Pour débusquer les problèmes, **j’ai fait jouer plusieurs modèles d’IA de pointe**. Ils ont pris des décisions, se sont retrouvés dans des situations délicates et m’ont donné largement de quoi travailler. En observant à quel moment une partie déraillait, j’ai pu remonter à la source de problèmes qu’on ne pouvait pas régler en changeant quelques phrases.
+  
+  - 🎲 **De Qwen 3.5 à Qwen 3.8 de la communauté.** J’ai mis à jour le modèle qui dirige les parties en local. Les tailles 2B, 4B et 9B sont toujours disponibles.
+  - **Une aventure qui ne démarre pas ne reste pas à moitié créée.** Le jeu continue de répondre pendant qu’il prépare la première scène. S’il n’arrive pas à la lancer, il ne laisse pas une partie à moitié créée.
+  - **En cas d’échec du chargement, vous retrouvez votre partie.** Si vous essayez d’ouvrir une autre partie et que quelque chose se passe mal, celle qui était ouverte reste là.
+  - **Vous pouvez annuler l’attente de l’IA** sans fermer le jeu.
+  - **La fiche conserve la répartition des compétences.** J’ai également corrigé des cas où un implant de rechange était comptabilisé comme si vous le portiez.
+  - **Si la transaction n’aboutit pas, vous ne payez pas.** Les achats, les réparations et les implants ne devraient plus vous laisser sans argent et sans ce qui était convenu lorsque l’opération échoue.
+  - **La narration ne déplace pas votre personnage par magie.** Si le maître de jeu envoie votre personnage dans un lieu inexistant, le jeu refuse ce déplacement.
+
+****************************************************************************************************
 10/05/2026 02:24 - Tests de jeu prolongés : actions liées à de vraies mécaniques - Beta_v063
 ****************************************************************************************************
 - What's New (FR):

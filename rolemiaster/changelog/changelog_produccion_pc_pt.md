@@ -1,4 +1,20 @@
 ****************************************************************************************************
+15/12/2026 06:25 - RolemIAster: do Qwen 3.5 ao Qwen 3.8 da comunidade - Beta_v064
+****************************************************************************************************
+- What's New (PT):
+  Desde a última atualização, **reformulei completamente o motor do RolemIAster** e fiz **centenas de pequenas mudanças**. Uma coisa é uma cena soar bem; outra é o jogo fazer o que acabou de narrar. Foi aí que mais mexi.
+  
+  Para encontrar os problemas, **coloquei vários modelos de IA de última geração para jogar**. Eles tomaram decisões, se meteram em encrencas e me deram trabalho de sobra. Ver em que ponto uma partida desandava me permitiu chegar à raiz de problemas que não se resolviam trocando algumas frases.
+  
+  - 🎲 **Do Qwen 3.5 ao Qwen 3.8 da comunidade.** Atualizei o modelo que conduz as partidas localmente. Os tamanhos 2B, 4B e 9B foram mantidos.
+  - **Uma aventura que não começa não fica pela metade.** O jogo continua respondendo enquanto prepara a primeira cena. Se não conseguir iniciá-la, não deixa uma partida criada pela metade.
+  - **Se o carregamento falhar, você continua de onde estava.** Se tentar abrir outra partida e algo der errado, a que estava aberta continua lá.
+  - **Você pode cancelar a espera pela IA** sem fechar o jogo.
+  - **A ficha mantém a distribuição de habilidades.** Também corrigi casos em que um implante reserva acabava sendo contabilizado como se estivesse equipado.
+  - **Se o negócio não for fechado, você não paga.** Compras, reparos e implantes não devem mais deixar você sem dinheiro e sem o que foi combinado quando a transação falha.
+  - **A narração não move sua ficha por mágica.** Se o mestre mandar seu personagem para um lugar que não existe, o jogo rejeita esse movimento.
+
+****************************************************************************************************
 10/05/2026 02:24 - Testes de jogo amplos: ações conectadas a mecânicas reais - Beta_v063
 ****************************************************************************************************
 - What's New (PT):

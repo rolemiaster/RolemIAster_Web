@@ -1,4 +1,20 @@
 ****************************************************************************************************
+15/12/2026 06:25 - RolemIAster: yhteisön Qwen 3.5:stä Qwen 3.8:aan - Beta_v064
+****************************************************************************************************
+- What's New (FI):
+  Edellisen päivityksen jälkeen **uudistin RolemIAsterin pelimoottorin perusteellisesti** ja tein **satoja pieniä muutoksia**. On eri asia, kuulostaako kohtaus hyvältä vai tekeekö peli sen, mitä se juuri kertoi. Juuri siihen olen keskittynyt eniten.
+  
+  Virheiden löytämiseksi **laitoin useita uusimman sukupolven tekoälymalleja pelaamaan**. Ne tekivät päätöksiä, joutuivat pulaan ja antoivat minulle runsaasti korjattavaa. Kun näin, missä kohtaa pelikerta meni pieleen, pääsin käsiksi sellaisten virheiden juurisyihin, joita ei saanut korjattua vaihtamalla muutamaa lausetta.
+  
+  - 🎲 **Yhteisön Qwen 3.5:stä Qwen 3.8:aan.** Päivitin paikallisia pelikertoja ohjaavan mallin. Koot 2B, 4B ja 9B ovat edelleen saatavilla.
+  - **Seikkailu, joka ei käynnisty, ei jää puolitiehen.** Peli vastaa edelleen, kun se valmistelee ensimmäistä kohtausta. Jos se ei pysty käynnistämään seikkailua, peliä ei jätetä puoliksi luoduksi.
+  - **Jos lataus epäonnistuu, voit jatkaa siitä, mihin jäit.** Jos yrität avata toisen pelin ja jokin menee pieleen, aiemmin avoinna ollut peli pysyy auki.
+  - **Voit peruuttaa tekoälyn odottamisen** sulkematta peliä.
+  - **Hahmolomake säilyttää kykyjen jaon.** Korjasin myös tilanteita, joissa varaosaimplantti laskettiin käytössä olevaksi implantiksi.
+  - **Jos kaupat jäävät tekemättä, sinua ei veloiteta.** Ostosten, korjausten ja implanttien ei enää pitäisi viedä rahojasi ja jättää sinua ilman sovittua, jos tapahtuma epäonnistuu.
+  - **Kerronta ei siirrä hahmoasi maagisesti.** Jos pelinjohtaja lähettää hahmosi paikkaan, jota ei ole olemassa, peli hylkää siirron.
+
+****************************************************************************************************
 10/05/2026 02:24 - Pitkätestit: todellisiin mekaniikoihin kytketyt toimet - Beta_v063
 ****************************************************************************************************
 - What's New (FI):

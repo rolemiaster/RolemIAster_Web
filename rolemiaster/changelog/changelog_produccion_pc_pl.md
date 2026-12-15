@@ -1,4 +1,20 @@
 ****************************************************************************************************
+15/12/2026 06:25 - RolemIAster: od Qwen 3.5 do społecznościowego Qwen 3.8 - Beta_v064
+****************************************************************************************************
+- What's New (PL):
+  Od ostatniej aktualizacji **przebudowałem silnik RolemIAster od podstaw** i wprowadziłem **setki drobnych zmian**. To jedno, żeby scena brzmiała dobrze; czymś innym jest to, żeby gra robiła to, o czym właśnie opowiedziała. Właśnie nad tym pracowałem najwięcej.
+  
+  Żeby znaleźć błędy, **posadziłem przy grze kilka najnowocześniejszych modeli AI**. Podejmowały decyzje, wpadały w kłopoty i dostarczały mi mnóstwo pracy. Obserwowanie, w którym momencie rozgrywka zaczynała się sypać, pozwoliło mi dotrzeć do źródła błędów, których nie dało się naprawić, zmieniając kilka zdań.
+  
+  - 🎲 **Od Qwen 3.5 do społecznościowego Qwen 3.8.** Zaktualizowałem model, który prowadzi rozgrywkę lokalnie. Nadal dostępne są rozmiary 2B, 4B i 9B.
+  - **Przygoda, która nie chce się rozpocząć, nie zostaje w połowie uruchomiona.** Gra nadal odpowiada podczas przygotowywania pierwszej sceny. Jeśli nie uda się jej rozpocząć, nie pozostawi niedokończonej sesji.
+  - **Jeśli wczytywanie się nie powiedzie, pozostajesz tam, gdzie byłeś.** Jeśli spróbujesz otworzyć inną sesję i coś pójdzie nie tak, ta, którą masz otwartą, nadal będzie dostępna.
+  - **Możesz przerwać oczekiwanie na AI**, nie zamykając gry.
+  - **Karta postaci zachowuje przydział umiejętności.** Naprawiłem też sytuacje, w których zapasowy implant był zaliczany tak, jakby był wszczepiony.
+  - **Jeśli transakcja nie dojdzie do skutku, nie zapłacisz za nią.** Zakupy, naprawy i implanty nie powinny już pozbawiać cię pieniędzy ani umówionego przedmiotu, gdy transakcja się nie powiedzie.
+  - **Narracja nie przesuwa twojego znacznika w magiczny sposób.** Jeśli prowadzący wyśle twoją postać w miejsce, które nie istnieje, gra odrzuci ten ruch.
+
+****************************************************************************************************
 10/05/2026 02:24 - Testy graczów: działania powiązane z rzeczywistymi mechanikami - Beta_v063
 ****************************************************************************************************
 - What's New (PL):

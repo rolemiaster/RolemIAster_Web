@@ -1,4 +1,20 @@
 ****************************************************************************************************
+15/12/2026 06:25 - RolemIAster: Qwen 3.5'ten topluluk Qwen 3.8'e - Beta_v064
+****************************************************************************************************
+- What's New (TR):
+  Son güncellemeden bu yana **RolemIAster motorunu baştan aşağı yeniledim** ve **yüzlerce küçük değişiklik yaptım**. Bir sahnenin kulağa hoş gelmesi başka, oyunun az önce anlattıklarını gerçekten yapması başka. En çok uğraştığım konu da buydu.
+  
+  Hataları bulmak için **son teknoloji ürünü birkaç yapay zekâ modelini oturtup oyun oynattım**. Kararlar aldılar, başlarını belaya soktular ve bana fazlasıyla iş çıkardılar. Bir oyunun nerede raydan çıktığını görmek, birkaç cümleyi değiştirerek çözülemeyen hataların kökenine inmeme yardımcı oldu.
+  
+  - 🎲 **Qwen 3.5'ten topluluk Qwen 3.8'e.** Yerel oyunları yöneten modeli güncelledim. 2B, 4B ve 9B boyutları kullanılmaya devam ediyor.
+  - **Başlamayan bir macera yarım kalmış sayılmaz.** İlk sahne hazırlanırken oyun yanıt vermeye devam ediyor. Sahne başlatılamazsa yarım yamalak bir kayıt oluşturulmuyor.
+  - **Yükleme başarısız olursa kaldığın yerden devam edersin.** Başka bir oyunu açmaya çalışırken bir şeyler ters giderse açık olan oyunun olduğu gibi kalır.
+  - **Oyunu kapatmadan yapay zekânın yanıtını beklemeyi iptal edebilirsin.**
+  - **Karakter sayfası beceri dağılımını koruyor.** Ayrıca yedek bir implantın takılıymış gibi sayıldığı bazı durumları da düzelttim.
+  - **Anlaşma sonuçlanmazsa ücret alınmaz.** Alışveriş, tamir ve implant işlemleri başarısız olduğunda artık paranı ve üzerinde anlaşılanları kaybetmemen gerekiyor.
+  - **Anlatım, karakterini sihirli bir şekilde hareket ettirmez.** Oyun yöneticisi karakterini var olmayan bir yere gönderirse oyun bu hareketi reddeder.
+
+****************************************************************************************************
 10/05/2026 02:24 - Test de juego ampliado: acciones conectadas a mecánicas reales - Beta_v063
 ****************************************************************************************************
 - What's New (TR):

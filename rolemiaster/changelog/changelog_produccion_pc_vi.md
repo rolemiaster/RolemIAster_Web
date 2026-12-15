@@ -1,4 +1,20 @@
 ****************************************************************************************************
+15/12/2026 06:25 - RolemIAster: từ Qwen 3.5 đến Qwen 3.8 của cộng đồng - Beta_v064
+****************************************************************************************************
+- What's New (VI):
+  Kể từ bản cập nhật gần nhất, tôi đã **đại tu toàn diện bộ máy của RolemIAster** và thực hiện **hàng trăm thay đổi nhỏ**. Một chuyện là cảnh truyện nghe có vẻ hay; chuyện khác là trò chơi thực sự làm đúng những gì nó vừa kể. Đó là phần tôi đã chỉnh sửa nhiều nhất.
+  
+  Để tìm lỗi, **tôi đã cho một số mô hình AI tiên tiến nhất chơi thử**. Chúng đưa ra quyết định, tự đẩy mình vào rắc rối và để lại cho tôi cả đống việc cần làm. Theo dõi xem một ván chơi trục trặc ở đâu đã giúp tôi tìm ra gốc rễ của những lỗi không thể khắc phục chỉ bằng cách sửa vài câu thoại.
+  
+  - 🎲 **Từ Qwen 3.5 đến Qwen 3.8 của cộng đồng.** Tôi đã cập nhật mô hình điều khiển các ván chơi chạy cục bộ. Các kích cỡ 2B, 4B và 9B vẫn được giữ nguyên.
+  - **Cuộc phiêu lưu không khởi chạy sẽ không bị bỏ dở giữa chừng.** Trò chơi vẫn phản hồi trong khi chuẩn bị cảnh đầu tiên. Nếu không thể bắt đầu, trò chơi sẽ không tạo ra một ván chơi dang dở.
+  - **Nếu tải thất bại, bạn vẫn ở nguyên chỗ cũ.** Nếu bạn thử mở một ván chơi khác nhưng có sự cố, ván đang mở vẫn được giữ nguyên.
+  - **Bạn có thể hủy việc chờ AI** mà không cần đóng trò chơi.
+  - **Bảng nhân vật vẫn giữ nguyên cách phân bổ kỹ năng.** Tôi cũng đã sửa các trường hợp bộ phận cấy ghép dự phòng bị tính như thể bạn đang lắp trên người.
+  - **Nếu giao dịch không thành, bạn sẽ không bị tính tiền.** Các giao dịch mua bán, sửa chữa và cấy ghép sẽ không còn khiến bạn mất tiền mà chẳng nhận được món hàng hay dịch vụ đã thỏa thuận khi giao dịch thất bại.
+  - **Lời kể không thể tự dưng dịch chuyển nhân vật của bạn.** Nếu người điều phối đưa nhân vật của bạn đến một địa điểm không tồn tại, trò chơi sẽ từ chối di chuyển.
+
+****************************************************************************************************
 10/05/2026 02:24 - Juegos de prueba largos: acciones conectadas a mecánicas reales - Beta_v063
 ****************************************************************************************************
 - What's New (VI):
