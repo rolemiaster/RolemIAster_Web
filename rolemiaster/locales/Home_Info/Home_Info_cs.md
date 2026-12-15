@@ -1,56 +1,160 @@
 # 📢 Zpráva od vývojáře (Předběžný přístup)
 
-Vítejte v RolemIAster. Než se ponoříte do svého dalšího velkého dobrodružství, chci vám ukrást minutu a uvést pár věcí na pravou míru (slibuji, že to bude stručné, kostky na vás čekají).
+Vítejte v RolemIAsteru!
 
-Tato hra je ve fázi **Předběžného přístupu (Early Access)**.
-Jsem sólový vývojář – ano, jen já, můj klávesnice a litry kávy –, což znamená, že dělám vše, co můžu, ale někdy na všechno nestíhám. Předem se omlouvám, pokud mi bude trvat déle opravit nějakého záludného brouka, implementovat funkci, po které tolik toužíte, nebo okamžitě odpovědět na Discordu. Balancuji, ale ještě jsem si nenarostly extra chapadla.
+Než se vrhnete do dalšího velkého dobrodružství, rád bych vám na minutku ukradl pozornost a řekl vám pár věcí. Slibuji, že budu stručný… i když jako vývojář hry na hrdiny už víte, že vedlejší úkoly se mají tendenci komplikovat. 🎲
 
-## ⚠️ Důležité upozornění k hardwaru (lokální vs. cloud)
-Existují dva způsoby hraní a vaše zkušenost závisí na tom, který si vyberete:
+RolemIAster je stále v **Předběžném přístupu (Early Access)**.
 
-*   **Lokální režim (zdarma, soukromý):** Pokud chcete spouštět AI na svém vlastním PC, požadavky obchodu (minimálně 8 GB VRAM) jsou svaté, abyste mohli začít správnou nohou. Méně než to a AI se bude ploužit nebo váš počítač zamrzne. Je to čistá matematika, ne magie, i když s Turbo Quant se to může změnit k lepšímu.
-*   **Cloudový režim (API Gemini, GPT atd. pouze pokud spustíte pomocí příkazu `--advanced`):** Tady se film mění! Pokud nastavíte hru pro používání cloudových služeb (jako Google Gemini nebo OpenAI), těžká práce se provádí na jejich serverech, ne na vašem. V tomto režimu hra běží plynule prakticky na jakémkoli zařízení, protože vaše grafická karta odpočívá.
+Za tímto projektem stojím pořád jen já, ve společnosti své klávesnice, znepokojivého množství kávy a umělé inteligence, která občas vypadá, jako by měla vlastní plány na ovládnutí světa.
 
-## Správa očekávání
-Pokud jste čekali bezchybnou AAA produkci, obávám se, že jste na špatném místě (prozatím). Hra je v rané fázi a upřímně, jen ti odvážní, kteří rozumí a podporují tento typ experimentálních projektů, mají trpělivost si ji teď užít.
+Hra se od svých prvních verzí výrazně posunula. Mnoho jejích mechanik prošlo revizí, jiné byly přestavěny od základů a některé byly rovnou poslány na hřbitov špatných nápadů.
 
-## Záruka spokojenosti
-Pokud máte pocit, že je hra pro vás příliš nedokončená nebo váš hardware příliš trpí, nikdo se nebude zlobit, pokud požádáte o vrácení peněz. Naopak, budu rád, když se v budoucnu vrátíte – a zaplatíte 40 nebo 60 USD, až bude hra vyleštěná a hotová 😉. Současná cena je dar za důvěru ve mě v této fázi.
+Ještě je před námi spousta práce, ale každá aktualizace nás přibližuje ke hře, kterou jsem vždycky chtěl vytvořit a jejíž podobu mi mnozí z vás pomohli utvářet.
 
-Nicméně, mé poděkování těm, kteří se rozhodnou zůstat, je nekonečné. Vaše hlášení a návrhy jsou skutečným motorem tohoto projektu. Díky vám se hra za pár týdnů brutálně zlepšila.
+---
 
-**RolemIAster se buduje na míru pro vás.**
+# 🚀 VÍTEJTE V QWEN 3.8! NOVÝ MOZEK, NOVÝ MOTOR A SPOUSTA DOTAŽENÝCH ŠROUBKŮ
 
-*Děkujeme za trpělivost, podporu a ať jsou kritici na vaší straně!*
+## 🧠 Chytřejší vypravěč
 
+Aktualizoval jsem místní generování umělé inteligence na **Qwen 3.8**, což představuje další krok vpřed oproti předchozí generaci Qwen 3.5.
 
-*********************************************************************************
-# 📢 AKTUALIZOVALI JSME NA QWEN 3.5 + TURBO QUANT! NOVÝ MOTOR, NOVÁ TECHNOLOGIE, NOVÁ ÉRA 🚀
-*********************************************************************************
+Jenže vyměnit model a čekat, že všechno bude fungovat lépe, by bylo příliš snadné. A bohužel pro můj spánek to takhle nefunguje.
 
-🚧 STAVENIŠTĚ: LOBOTOMIE DOKONČENA (A FUNGUJE) 🧠🔧
-Na čem pracuji?
-Měním herní motor a není to žádná maličkost.
-Doposud, pokaždé když jste odehráli tah, systém hodil AI "balík" pravidel o 15 000 až 20 000 tokenech. V podstatě to bylo jako nutit vypravěče, aby si před každou větou přečetl celou příručku. 📚🥵
-Implementoval jsem dvě technologie, které pracují v týmu:
+Zrevidoval jsem také způsob, jakým hra komunikuje s umělou inteligencí, jak jí předává pravidla, jak vyhodnocuje její odpovědi a jak ověřuje, zda to, co vypráví, dává v rámci hry smysl.
 
-1. 🧠 **TurboQuant — Komprimovaná paměť**
-   - Integroval jsem technologii od Googlu (představenou na ICLR 2026), která komprimuje paměť AI na téměř třetinu původní velikosti.
-   - Pokud máte RTX řady 3000, 4000 nebo 5000, hra ji automaticky využije.
-   - ⚠️ **DŮLEŽITÁ POZNÁMKA K GPU AMD:** I KDYŽ EXISTUJÍ NÁZNAKY FUNGOVÁNÍ TURBO QUANT NA KARTÁCH AMD/INTEL (VULKAN), V PRAXI TO MÁ HODNĚ CHYB, A PROTO SE PROSÍM PRO NÍ NEBUDE IMPLEMENOVAT. OČEKÁVÁME, ŽE KOMUNITA UDĚLÁ SVÉ VLASTNÍ, A BRZY SE DOČKÁME NOVINEK.
-   - **Výsledek:** AI si pamatuje více a spotřebovává méně VRAM. Je to čistá digitální magie. ✨
+Cílem je, aby náš vypravěč lépe zvládal například:
 
-2. 📖 **Masivní kontext (+200%)**
-   - Chirurgicky jsem přepsal výpočet konverzační paměti: nyní hra čte technické specifikace každého modelu a přesně počítá, kolik se vejde do vaší GPU.
-   - Model 9B se z paměti o ~36 000 slovech přesune na více než ~110 000 na GPU s 16 GB VRAM. 🚀
-   - Navíc jsem zvýšil limit odpovědi ze 4 096 na 8 192 tokenů: delší vyprávění bez přerušení uprostřed věty.
+- 📖 Udržovat příběhovou konzistenci a pamatovat si předchozí události.
+- 🌍 Respektovat prostředí, specifika a pravidla jednotlivých světů.
+- 🎭 Ztvárňovat postavy a rozvíjet přirozenější situace.
+- ⚔️ Správně uplatňovat bojové mechaniky, schopnosti a kouzla.
+- 🎒 Spravovat inventáře, vybavení, předměty a ekonomiku.
+- 🎲 Respektovat vaše rozhodnutí a nepřebírat kontrolu nad vaší postavou.
 
-Konečný výsledek: Většinou vyšší rychlost, dlouhé hry, které neztrácejí nit, a mnohem soustředěnější (a střízlivější) AI. 🎯
+Stručně řečeno, aby se věnoval vedení dobrodružství a nevymýšlel si pravidla pokaždé, když se mu zachce.
 
-Poznámka k realitě (Vyloučení odpovědnosti 🧐):
-Pokud i giganti ze Silicon Valley (Gemini, ChatGPT...) občas vidí růžové slony, můj lokální model nebude 100% dokonalý. Ale už to není "opilý strýc na svatbě" – teď je to kompetentní Master rolí se skutečnou sloní pamětí. 🐘
+## ⚙️ Modernizace motoru umělé inteligence
 
-Děkuji za trpělivost při dolaďování šroubků! 🛠️✨
-*********************************************************************************
+Aktualizoval jsem také technologické jádro, které umožňuje spouštět umělou inteligenci přímo ve vašem počítači.
 
-<!-- source_hash: 1f0f19c3 -->
+Tato aktualizace přináší vylepšení inferenčního enginu, správy paměti, zpracování kontextu a generování odpovědí.
+
+Mezi hlavní novinky patří:
+
+- **Aktualizace jádra llama.cpp** a jeho komponent pro místní spouštění.
+- **Lepší využití dostupné grafické paměti (VRAM)**.
+- **Optimalizace zpracování pokynů**, které umělá inteligence dostává.
+- **Vylepšení správy kontextového okna**, tedy množství informací, které může umělá inteligence zpracovávat současně.
+- **Spekulativní generování (MTP)** v kompatibilních konfiguracích. Tato technologie umožňuje předvídat a ověřovat několik částí odpovědi, a tím urychlit její generování.
+- **Vylepšení ochrany před neúplnými odpověďmi** a omezení případů, kdy engine zbytečně zahodí odpověď, kterou by dokázal vygenerovat.
+
+Jedním z mých hlavních cílů je i nadále zkracovat dobu čekání, zejména pro ty z vás, kteří máte grafické karty s menší pamětí.
+
+Protože buďme upřímní: něco jiného je, když vaše postava musí tři dny čekat, než jí kovář dokončí meč, a něco úplně jiného je, když musíte čekat také vy. 🔨
+
+## 📚 Méně byrokracie pro vypravěče, více dobrodružství pro vás
+
+Jednou z největších výzev RolemIAsteru je zajistit, aby relativně malá umělá inteligence zvládla komplexitu celé hry na hrdiny.
+
+Nestačí ji požádat, aby napsala hezký příběh. Musí rozumět světu, postavám, jejich vztahům, pravidlům, inventáři, důsledkům vašich činů a mnoha dalším věcem.
+
+Proto jsem věnoval značné úsilí revizi interních pokynů hry, odstraňování rozporů a lepšímu rozdělení odpovědnosti mezi umělou inteligenci a samotný herní engine.
+
+**Filozofie je jednoduchá: nechat umělou inteligenci starat se o kreativitu a motor o to, co dokáže přesněji vypočítat a ověřit.**
+
+Čím méně příležitostí dáme umělé inteligenci k chybám v mechanických otázkách, tím více se bude moci věnovat tomu, co nás skutečně zajímá: vytváření skvělého dobrodružství.
+
+---
+
+# 🖥️ Jaký model umělé inteligence bych měl používat?
+
+RolemIAster nabízí místní modely různých velikostí, které se přizpůsobí možnostem vašeho počítače.
+
+- **🟢 Qwen 3.8 — 2B:** Nejlehčí varianta. Upřednostňuje nízkou spotřebu prostředků a rychlost, ale za cenu nižší schopnosti uvažovat a porozumět.
+- **🟡 Qwen 3.8 — 4B:** Střední varianta pro ty, kteří hledají rovnováhu mezi výkonem a kvalitou.
+- **🔵 Qwen 3.8 — 9B:** Doporučená varianta, pokud ji váš hardware zvládne. Nabízí lepší schopnost vyhodnocovat složité situace, řídit se pokyny a rozvíjet příběh.
+
+**Největší model není vždy pro váš počítač tou nejlepší volbou.**
+
+Pokud vyberete model, který překračuje možnosti vaší grafické karty, část práce bude muset probíhat s využitím dalších systémových prostředků, což může výrazně prodloužit dobu odezvy.
+
+Menší model, který běží plynule, může nabídnout mnohem příjemnější zážitek než velký model, který se sotva plouží.
+
+## ⚠️ Důležité informace o hardwaru
+
+### 🏠 Místní režim — Bez poplatků za jednotlivé dotazy a s větším soukromím
+
+Umělá inteligence běží přímo ve vašem počítači.
+
+Výkon závisí především na vaší grafické kartě, dostupné paměti VRAM, vybraném modelu a množství kontextu, které musí zpracovat.
+
+Požadavky uvedené na stránce hry ve službě Steam zůstávají doporučeným vodítkem. Vylepšení enginu a dostupnost menších modelů však mají rozšířit možnosti hraní i na skromnějších počítačích.
+
+RolemIAster podporuje různé technologie akcelerace:
+
+- **NVIDIA:** akcelerace pomocí CUDA.
+- **AMD a Intel:** akcelerace pomocí Vulkanu v kompatibilních konfiguracích.
+
+Ne všechny optimalizační technologie jsou dostupné pro každou grafickou kartu a jejich výsledky se mohou lišit.
+
+Mějte také na paměti, že jiné spuštěné programy mohou spotřebovávat grafickou paměť, kterou hra potřebuje ke správnému fungování.
+
+### ☁️ Cloudový režim — Externí umělá inteligence
+
+Pokud raději používáte externí služby umělé inteligence, například Google Gemini, OpenAI, DeepSeek, Groq nebo OpenRouter, můžete je nastavit přímo v panelu nastavení umělé inteligence ve hře.
+
+**Všechny možnosti nastavení umělé inteligence jsou nyní odemčené pro všechny hráče!** Už není potřeba používat speciální příkazy ani parametry při spuštění.
+
+V tomto režimu probíhá zpracování umělé inteligence na serverech poskytovatele, což výrazně snižuje nároky na místní hardware.
+
+Budete potřebovat připojení k internetu a příslušné přihlašovací údaje. Někteří poskytovatelé mohou podle zvoleného tarifu účtovat poplatky nebo uplatňovat limity využití.
+
+---
+
+# 🤖 Trocha reality
+
+Ať už se náš vypravěč zlepšil sebevíc, pořád je to umělá inteligence.
+
+A v případě místního spouštění mluvíme o relativně malých modelech, které musí běžet na běžném domácím počítači, nikoli v datovém centru s tolika grafickými kartami, že by dokázaly vytopit celé město.
+
+Jestliže i technologičtí giganti ze Silicon Valley s obrovskou infrastrukturou stále mají potíže rozlišit skutečnost od obzvlášť přesvědčivé halucinace, představte si, jak náročné je přimět domácí model, aby vedl celou kampaň hry na hrdiny.
+
+Může se splést, špatně pochopit situaci, zapomenout na nějaký detail nebo učinit diskutabilní příběhové rozhodnutí.
+
+Mým úkolem je nejen zlepšovat jeho výkon, ale také vytvářet systém, který tyto chyby omezuje, pokud možno je odhaluje a brání tomu, aby vám zkazily dobrodružství.
+
+**Cílem není, aby za vás umělá inteligence napsala předem daný příběh, ale aby s vámi dokázala příběh vytvářet.**
+
+Právě tato svoboda dělá RolemIAster výjimečným a zároveň z něj činí ďábelsky složitý projekt na vývoj.
+
+---
+
+# ❤️ Očekávání a záruka spokojenosti
+
+Pokud jste až sem dočetli v očekávání hotového AAA trháku bez jediné chyby, ještě jsme tak daleko nedošli.
+
+RolemIAster je nezávislý, experimentální projekt, který se neustále vyvíjí. Některé jeho technologie postupují tak rychle, že to, co bylo včera revolučním řešením, se dnes může stát archeologickým artefaktem.
+
+Pokud máte pocit, že je hra pro vás stále příliš nedodělaná nebo že vám váš počítač neposkytuje očekávaný zážitek, naprosto pochopím, když požádáte o vrácení peněz v souladu s podmínkami služby Steam.
+
+Budu rád, když se vrátíte, až bude hra vyzrálejší, a samozřejmě tehdy zaplatíte těch 40 nebo 60 dolarů, které může po dokončení stát. 😉
+
+Současná cena je mým způsobem, jak poděkovat těm, kteří se rozhodli tomuto projektu důvěřovat už od jeho prvních fází.
+
+Všem, kteří tu stále jste, posíláte hlášení o chybách, sdílíte svá dobrodružství, navrhujete vylepšení a snášíte občasné existenciální krize našeho virtuálního vypravěče:
+
+**DĚKUJI.**
+
+Mnohá vylepšení, která dnes můžete využívat, vznikla právě proto, že si někdo z vás dal tu práci a vysvětlil mi, co nefungovalo nebo jak by to mohlo fungovat lépe.
+
+**RolemIAster se vytváří na míru vám, ne bez vás.**
+
+A teď už dost řečí o grafických kartách, jazykových modelech a další technologické magii.
+
+Čekají na nás světy k prozkoumání, kobky k vyplenění a hrozná rozhodnutí s naprosto nepředvídatelnými následky.
+
+*Ať vám kostky přejí a ať se váš vypravěč nerozhodne uprostřed krčmy jen tak improvizovat s drakem!* 🐉🎲
+
+<!-- source_hash: 81929ee5 -->

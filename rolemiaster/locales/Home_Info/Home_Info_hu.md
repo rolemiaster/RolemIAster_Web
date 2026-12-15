@@ -1,56 +1,160 @@
 # 📢 Fejlesztői üzenet (Korai hozzáférés)
 
-Üdvözlünk a RolemIAsterben. Mielőtt belemerülnél a következő nagy kalandodba, szeretnék elrabolni egy percet, hogy tisztázzak pár dolgot (ígérem, rövid leszek, a kockák már várnak).
+Üdvözlünk a RolemIAsterben!
 
-Ez a játék **Korai hozzáférés (Early Access)** fázisban van.
-Egyedülálló fejlesztő vagyok – igen, csak én, a billentyűzetem és liter kávé –, ami azt jelenti, hogy mindent megteszek, amit csak tudok, de néha nem érek oda mindenre időben. Előre is elnézést kérek, ha lassan javítok ki egy-egy rakoncátlan hibát, valósítom meg azt a funkciót, amit nagyon szeretnél, vagy azonnal válaszolok a Discordon. Zsonglőrködöm, de még nem nőttek extra csápjaim.
+Mielőtt belevetnéd magad a következő nagy kalandodba, szeretnék egy percre feltartani, hogy elmeséljek néhány dolgot. Ígérem, rövid leszek… bár szerepjáték-fejlesztőként már tudod, hogy a mellékküldetések hajlamosak bonyolulttá válni. 🎲
 
-## ⚠️ Fontos figyelmeztetés hardverrel kapcsolatban (Helyi vs. Felhő)
-Kétféleképpen játszhatsz, és a tapasztalatod attól függ, melyiket választod:
+A RolemIAster továbbra is **Korai hozzáférésű (Early Access)** játék.
 
-*   **Helyi mód (Ingyenes, Privát):** Ha az AI-t a saját PC-den szeretnéd futtatni, a bolt követelményei (Minimum 8GB VRAM) szentek ahhoz, hogy jó lábakon indulj. Kevesebből az AI vontatottan fut, vagy lefagyasztja a gépedet. Ez tiszta matematika, nem varázslat, bár a Turbo Quanttal ez most változhat a jobb irányba.
-*   **Felhő mód (Gemini, GPT API stb., csak ha `--advanced` paranccsal indítod):** Itt változik a játék! Ha a játékot úgy konfigurálod, hogy felhőszolgáltatásokat használjon (például Google Gemini vagy OpenAI), a nehéz munka az ő szerverükön történik, nem a tiéden. Ebben a módban a játék gyakorlatilag bármilyen gépen gördülékenyen fut, mivel a grafikus kártyád pihen.
+A projekt mögött továbbra is egyedül állok, a billentyűzetem, aggasztó mennyiségű kávé és egy mesterséges intelligencia társaságában, amely néha úgy tűnik, saját terveket sző a világuralomra.
 
-## Elvárások kezelése
-Ha olyan zökkenőmentes, AAA szuperprodukciót vártál, akkor attól tartok, rossz helyre jöttél (egyelőre). A játék egy korai szakaszban van, és őszintén szólva, csak a bátrak, akik megértik és támogatják az ilyen kísérleti projekteket, rendelkeznek elég türelemmel ahhoz, hogy most élvezzék.
+A játék rengeteget fejlődött az első változatai óta. Sok mechanikáját átdolgoztam, másokat az alapjaiktól építettem újra, néhányat pedig egyenesen a rossz ötletek temetőjébe küldtem.
 
-## Elégedettségi garancia
-Ha úgy érzed, a játék túl zöld még neked, vagy a hardvered túl sokat szenved, senki nem fog megharagudni, ha visszakéred a pénzed. Éppen ellenkezőleg, örömmel látlak majd újra a jövőben – és hogy 40 vagy 60 USD-t fizetsz majd, amikor a játék csiszolt és befejezett lesz 😉—. A jelenlegi ár egy ajándék, amiért bíztál bennem ebben a szakaszban.
+Még sok munka vár ránk, de minden frissítéssel közelebb kerülünk ahhoz a játékhoz, amelyet mindig is szerettem volna megalkotni, és amely formálásában sokan segítettetek.
 
-Mindezek után, végtelen hálával tartozom azoknak, akik úgy döntenek, maradnak. A jelentéseitek és javaslataitok a projekt igazi motorjai. Nektek köszönhetően a játék hetek alatt brutálisan fejlődött.
+---
 
-**A RolemIAster veletek együtt épül.**
+# 🚀 ÜDV A QWEN 3.8-BAN! ÚJ AGY, ÚJ MOTOR ÉS JÓ PÁR MEGHÚZOTT CSAVAR
 
-*Köszönöm a türelmet, a támogatást, és hogy a kritikusok az oldaladon állnak!*
+## 🧠 Intelligensebb szerepjáték-mesélő
 
+A helyi mesterségesintelligencia-generálást **Qwen 3.8**-ra frissítettem, ezzel újabb nagy lépést téve az előző, Qwen 3.5-ös generációhoz képest.
 
-*********************************************************************************
-# 📢 FRISSÍTVE QWEN 3.5 + TURBO QUANTRA! ÚJ MOTOR, ÚJ TECHNOLÓGIA, ÚJ KORSZAK 🚀
-*********************************************************************************
+De egyszerűen modellt váltani és azt várni, hogy minden jobban működjön túl könnyű lenne. És sajnos az alvásra szánt óráim kárára ez nem így működik.
 
-🚧 ÉPÍTKEZÉSI TERÜLET: LOBOTÓMIA ELVÉGEZVE (ÉS MŰKÖDIK) 🧠🔧
-Mivel vagyok elfoglalva?
-A játék motorját cserélem, és ez nem kis falat.
-Eddig minden egyes kör után a rendszer 15 000-20 000 tokenes "köteget" dobott az AI-nak a szabályokból. Alapvetően olyan volt, mintha a mestert minden mondat előtt a teljes kézikönyv elolvasására kényszerítenénk. 📚🥵
-Két technológiát implementáltam, amelyek együtt dolgoznak:
+Azt is átnéztem, hogyan kommunikál a játék a mesterséges intelligenciával, hogyan adja át neki a szabályokat, hogyan értelmezi a válaszait, és hogyan ellenőrzi, hogy amit mesél, az illeszkedik-e a játék eseményeihez.
 
-1. 🧠 **TurboQuant — A tömörített memória**
-   - Integráltam egy Google technológiát (az ICLR 2026-ban bemutatott), amely az AI memóriáját eredeti méretének közel egyharmadára tömöríti.
-   - Ha van RTX 3000-es, 4000-es vagy 5000-es sorozatú kártyád, a játék automatikusan kihasználja azt.
-   - ⚠️ **FONTOS MEGJEGYZÉS AMD GPU-KHOZ:** BÁR VANNAK INDÍCIÓK A TURBO QUANT MŰKÖDÉSÉRE AMD/INTEL KÁRTYÁKON (VULKAN), GYAKORLATILAG NAGYON SOK HIBA VAN, ÉS EZÉRT EGYELŐRE NEM KERÜL IMPLEMENTÁLÁSRA. REMÉLJÜK, HOGY A KÖZÖSSÉG KITALÁL VALAMIT, ÉS HAMAROSAN ÚJ INFORMÁCIÓINK LESZNEK.
-   - **Eredmény:** Az AI kevesebb VRAM felhasználásával többet jegyez meg. Ez tiszta digitális varázslat. ✨
+A cél az, hogy a szerepjáték-mesélőnk jobban boldoguljon az alábbiakkal:
 
-2. 📖 **Masszív kontextus (+200%)**
-   - Sebészileg írtam át a konverziós memória számítását: mostantól a játék elolvassa az egyes modellek technikai specifikációit, és pontosan kiszámítja, mennyi fér bele a GPU-dba.
-   - A 9B modell ~36 000 szóból több mint ~110 000 szót képes megjegyezni egy 16 GB VRAM-mal rendelkező GPU-n. 🚀
-   - Emellett a válasz limitejét 4096-ról 8192 tokenre emeltem: hosszabb narrációk vágás nélkül, fél mondatban.
+- 📖 A történet következetességének megőrzése és a korábbi események észben tartása.
+- 🌍 Az egyes világok hangulatának, sajátosságainak és szabályainak tiszteletben tartása.
+- 🎭 A karakterek megformálása és természetesebb helyzetek kialakítása.
+- ⚔️ A harci mechanikák, képességek és varázslatok helyes alkalmazása.
+- 🎒 A leltár, a felszerelés, a tárgyak és a gazdaság kezelése.
+- 🎲 A döntéseid tiszteletben tartása anélkül, hogy átvenné az irányítást a karaktered felett.
 
-Végeredmény: Többnyire kiváló sebesség, hosszú játékmenetek, amelyek nem vesztik el a fonalat, és egy sokkal fókuszáltabb (és józanabb) AI. 🎯
+Egyszóval: a kaland vezetésével foglalkozzon, ne pedig azzal, hogy valahányszor kedve tartja, újraírja a szabálykönyvet.
 
-Valósági megjegyzés (Disclaimer 🧐):
-Ha még a Szilícium-völgyi óriások (Gemini, ChatGPT...) is néha rózsaszín elefántokat látnak, az én helyi modellem sem lesz 100%-ban tökéletes. De már nem az a "részeg nagybácsi az esküvőn" – most egy kompetens szerepjáték-mester valódi elefántmemóriával. 🐘
+## ⚙️ A mesterséges intelligencia motorjának megújítása
 
-Köszönöm a türelmet, amíg finomhangoltam a csavarokat! 🛠️✨
-*********************************************************************************
+Azt a technológiai szívet is frissítettem, amely lehetővé teszi, hogy a mesterséges intelligencia közvetlenül a számítógépeteken fusson.
 
-<!-- source_hash: 1f0f19c3 -->
+Ez a frissítés fejlesztéseket tartalmaz a következtetési motor, a memóriakezelés, a kontextus feldolgozása és a válaszgenerálás terén.
+
+A főbb újdonságok:
+
+- **A llama.cpp magjának és a helyi futtatáshoz szükséges összetevőinek frissítése.**
+- **A rendelkezésre álló grafikus memória (VRAM) jobb kihasználása.**
+- **A mesterséges intelligencia által kapott utasítások feldolgozásának optimalizálása.**
+- **A kontextusablak kezelésének fejlesztése**, vagyis annak a mennyiségű információnak a növelése, amelyet a mesterséges intelligencia egyszerre tud kezelni.
+- **Spekulatív generálás (MTP)** a kompatibilis konfigurációkban. Ez a technológia a válasz több részletének előrejelzésével és ellenőrzésével gyorsítja a generálást.
+- **A hiányos válaszok elleni védelem fejlesztése**, miközben azt is elkerüli, hogy a motor szükségtelenül eldobjon olyan válaszokat, amelyeket egyébként képes lenne létrehozni.
+
+Az egyik fő célom továbbra is a várakozási idő csökkentése, különösen azok számára, akik kevesebb memóriával rendelkező grafikus kártyát használtok.
+
+Mert valljuk be, egy dolog, hogy a karakterednek három napot kell várnia, amíg a kovács befejezi a kardját, és egészen más, hogy neked is ennyit kell várnod. 🔨
+
+## 📚 Kevesebb adminisztráció a mesélőnek, több kaland neked
+
+A RolemIAster egyik legnagyobb kihívása, hogy egy viszonylag kisméretű mesterséges intelligencia képes legyen kezelni egy teljes szerepjáték összetettségét.
+
+Nem elég megkérni, hogy írjon egy szép történetet. Meg kell értenie a világot, a karaktereket, a kapcsolataikat, a szabályokat, a leltárt, a cselekedeteid következményeit és még sok minden mást.
+
+Ezért rengeteg munkát szántam a játék belső utasításainak átnézésére, az ellentmondások megszüntetésére, valamint a mesterséges intelligencia és a játékmotor közötti feladatmegosztás javítására.
+
+**Az alapelv egyszerű: az MI-re bízzuk a kreativitást, a motorra pedig azt, amit pontosabban tud kiszámítani és ellenőrizni.**
+
+Minél kevesebb lehetőséget adunk az MI-nek arra, hogy mechanikai kérdésekben hibázzon, annál inkább arra összpontosíthat, ami igazán érdekel minket: egy jó kaland megalkotására.
+
+---
+
+# 🖥️ Melyik mesterségesintelligencia-modellt használjam?
+
+A RolemIAster többféle méretű helyi modellt kínál, hogy megfeleljen a gépetek képességeinek.
+
+- **🟢 Qwen 3.8 — 2B:** A legkönnyebb változat. Kis erőforrásigényre és nagy sebességre törekszik, a következtetési és értelmezési képességek rovására.
+- **🟡 Qwen 3.8 — 4B:** Köztes választás azoknak, akik egyensúlyt keresnek a teljesítmény és a minőség között.
+- **🔵 Qwen 3.8 — 9B:** Az ajánlott lehetőség, ha a hardveretek elbírja. Jobban értelmez összetett helyzeteket, követi az utasításokat és bontja ki a történetet.
+
+**A nagyobb modell nem mindig a legjobb választás a gépetekhez.**
+
+Ha a grafikus kártyátok kapacitását meghaladó modellt választotok, a munka egy részét a rendszer más erőforrásai végzik majd, ami jelentősen megnövelheti a válaszidőt.
+
+Egy gördülékenyen futó kisebb modell sokkal kellemesebb élményt nyújthat, mint egy nagy, amely csak vánszorog.
+
+## ⚠️ Fontos tudnivalók a hardverről
+
+### 🏠 Helyi mód — Nincsenek lekérdezési díjak, nagyobb adatvédelem
+
+A mesterséges intelligencia a saját számítógépeteken fut.
+
+A teljesítmény elsősorban a grafikus kártyátoktól, a rendelkezésre álló VRAM mennyiségétől, a kiválasztott modelltől és a feldolgozandó kontextus méretétől függ.
+
+A Steam áruházban feltüntetett rendszerkövetelmények továbbra is az ajánlott viszonyítási alapot jelentik. A motor fejlesztései és a kisebb modellek elérhetősége azonban arra szolgálnak, hogy szerényebb gépeken is több lehetőség legyen a játék élvezetére.
+
+A RolemIAster többféle gyorsítási technológiát támogat:
+
+- **NVIDIA:** gyorsítás CUDA-val.
+- **AMD és Intel:** gyorsítás Vulkan segítségével, kompatibilis konfigurációk esetén.
+
+Nem minden optimalizálási technológia érhető el minden grafikus kártyán, és az eredmények sem egyformák.
+
+Arra is figyeljetek, hogy más megnyitott programok is használhatják azt a grafikus memóriát, amelyre a játéknak szüksége van a megfelelő működéshez.
+
+### ☁️ Felhőmód — Külső mesterséges intelligencia
+
+Ha külső mesterségesintelligencia-szolgáltatásokat, például a Google Geminit, az OpenAI-t, a DeepSeeket, a Groqot vagy az OpenRoutert szeretnétek használni, közvetlenül a játék MI-beállítási paneljén konfigurálhatjátok őket.
+
+**A mesterséges intelligencia minden konfigurációs lehetősége mostantól minden játékos számára elérhető!** Nincs többé szükség speciális parancsokra vagy indítási paraméterekre.
+
+Ebben a módban a mesterséges intelligencia feldolgozása a szolgáltató szerverein történik, így jelentősen csökken a helyi hardverigény.
+
+Internetkapcsolatra és a megfelelő hitelesítő adatok megadására lesz szükségetek. Egyes szolgáltatók az előfizetett szolgáltatástól függően díjat vagy használati korlátot alkalmazhatnak.
+
+---
+
+# 🤖 Egy kis valóságérzék
+
+Bármennyit is fejlődött a szerepjáték-mesélőnk, továbbra is mesterséges intelligencia.
+
+A helyi futtatás esetében ráadásul viszonylag kis modellekről van szó, amelyeknek egy otthoni számítógépen kell futniuk, nem pedig egy olyan adatközpontban, ahol annyi grafikus kártya van, hogy egy egész várost fel lehetne velük fűteni.
+
+Ha még a Szilícium-völgy óriásainak is gondot okoz, hogy hatalmas infrastruktúrájuk mellett megkülönböztessék a valóságot egy különösen meggyőző hallucinációtól, képzeljétek el, milyen kihívás egy otthoni modellt rávenni arra, hogy egy teljes szerepjáték-kampányt vezessen.
+
+Előfordulhat, hogy hibázik, félreértelmez egy helyzetet, elfelejt egy részletet vagy vitatható narratív döntést hoz.
+
+Az én feladatom egyszerre javítani a teljesítményén, és olyan rendszert építeni, amely csökkenti ezeket a hibákat, lehetőség szerint észleli őket, és megakadályozza, hogy tönkretegyék a kalandotokat.
+
+**Nem az a cél, hogy a mesterséges intelligencia egy előre meghatározott történetet írjon meg helyettetek, hanem hogy veletek együtt alkosson történetet.**
+
+Éppen ez a szabadság teszi különlegessé a RolemIAstert, és egyben ettől olyan pokolian nehéz fejleszteni.
+
+---
+
+# ❤️ Elvárások kezelése és elégedettségi garancia
+
+Ha idáig eljutottál, és egy teljesen kész, hibátlan AAA-szuperprodukciót vársz, még nem tartunk ott.
+
+A RolemIAster független, kísérleti és folyamatosan fejlődő projekt. Néhány technológia olyan gyorsan változik, hogy ami tegnap még forradalmi megoldásnak számított, ma már régészeti leletté válhat.
+
+Ha úgy érzed, hogy a játék még túl kiforratlan számodra, vagy a géped nem nyújtja azt az élményt, amire számítottál, teljesen megértem, ha a Steam feltételeinek megfelelően visszatérítést kérsz.
+
+Örömmel látlak viszont, amikor a játék kiforrottabb lesz, és persze akkor kifizetheted azt a 40 vagy 60 dollárt, amibe elkészültekor kerülhet. 😉
+
+A jelenlegi ár az én módja annak, hogy megköszönjem azoknak, akik úgy döntöttetek, hogy a projekt korai szakaszától kezdve megbíztok benne.
+
+Mindannyiótoknak, akik továbbra is itt vagytok, hibajelentéseket küldtök, megosztjátok a kalandjaitokat, fejlesztéseket javasoltok, és elviselitek virtuális mesélőnk időnkénti egzisztenciális válságait:
+
+**KÖSZÖNÖM.**
+
+A ma elérhető fejlesztések közül sok azért született meg, mert valaki vette a fáradságot, és elmagyarázta, mi nem működik, vagy hogyan működhetne jobban.
+
+**A RolemIAster nektek készül, nem a fejetek fölött.**
+
+És most már tényleg hagyjuk a grafikus kártyákat, a nyelvi modelleket és a többi technológiai varázslatot.
+
+Felfedezésre váró világok, kifosztásra váró kazamaták és meghozandó, rettenetes döntések várnak rátok, teljesen kiszámíthatatlan következményekkel.
+
+*Legyenek veletek a kockák, és a mesélőtök ne találjon ki egy sárkányt a fogadó közepére!* 🐉🎲
+
+<!-- source_hash: 81929ee5 -->

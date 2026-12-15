@@ -1,56 +1,160 @@
-# 📢 Besked fra Udvikleren (Early Access)
+# 📢 Besked fra udvikleren (Early Access)
 
-Velkommen til RolemIAster. Før du kaster dig ud i dit næste store eventyr, vil jeg gerne bruge et minut på at afklare et par ting (jeg lover at være kort, for terningerne venter på dig).
+Velkommen til RolemIAster!
 
-Dette spil er i **Early Access**-fase.
-Jeg er en enlig udvikler — ja, kun mig, mit tastatur og liter af kaffe — hvilket betyder, at jeg gør alt, hvad jeg kan, men nogle gange når jeg ikke det hele i tide. Jeg undskylder på forhånd, hvis det tager mig tid at rette en svær bug, implementere den funktion, du så gerne ønsker, eller svare med det samme på Discord. Jeg jonglerer, men jeg har endnu ikke fået ekstra tentakler.
+Inden du kaster dig ud i dit næste store eventyr, vil jeg gerne stjæle et øjeblik af din tid til at fortælle dig et par ting. Jeg lover at gøre det kort … men når man nu er udvikler af et rollespil, ved du jo, at sidemissioner har det med at blive mere komplicerede. 🎲
 
-## ⚠️ Vigtig Bemærkning om Hardware (Lokal vs. Cloud)
-Her er to måder at spille på, og din oplevelse afhænger af, hvilken du vælger:
+RolemIAster er stadig i **Early Access (tidlig adgang)**.
 
-*   **Lokal Tilstand (Gratis, Privat):** Hvis du vil køre IA'en på din egen PC, er butikkens krav (minimum 8GB VRAM) hellige for at komme godt fra start. Mindre end det, og IA'en vil køre langsomt eller fryse din computer. Det er ren matematik, ikke magi, selvom det med Turbo Quant nu kan ændre sig til det bedre.
-*   **Cloud Tilstand (Gemini, GPT API osv. kun hvis du starter med kommandoen `--advanced`):** Her ændrer filmen sig! Hvis du konfigurerer spillet til at bruge cloud-tjenester (som Google Gemini eller OpenAI), bliver det tunge arbejde udført på deres servere, ikke på din. I denne tilstand kører spillet flydende på stort set enhver enhed, da dit grafikkort hviler.
+Bag dette projekt står jeg stadig alene, ledsaget af mit tastatur, bekymrende mængder kaffe og en kunstig intelligens, der indimellem ser ud til at have sine egne planer om at overtage verden.
 
-## Forventningsstyring
-Hvis du kom for at forvente en fejlfrit AAA-produktion, frygter jeg, at du er på det forkerte sted (for nu). Spillet er i en tidlig fase, og ærligt talt er det kun de modige, der forstår og støtter denne type eksperimentelle projekter, som har tålmodighed til at nyde det lige nu.
+Spillet har udviklet sig enormt siden de første versioner. Mange af dets mekanikker er blevet gennemgået, andre bygget op fra bunden, og nogle er ganske enkelt blevet sendt på kirkegården for dårlige idéer.
 
-## Tilfredshedsgaranti
-Hvis du føler, at spillet er for umodent for dig, eller dit hardware lider for meget, bliver ingen sure, hvis du beder om en refusion. Tværtimod vil jeg blive glad for at se dig tilbage i fremtiden — og for at du betaler 40 eller 60 USD, når spillet er poleret og færdigt 😉—. Den nuværende pris er en gave for at stole på mig i denne fase.
+Der er stadig arbejde at gøre, men hver opdatering bringer os tættere på det spil, jeg altid har ønsket at skabe, og som mange af jer har hjulpet mig med at forme.
 
-Når det er sagt, er min taknemmelighed uendelig for dem, der vælger at blive. Jeres rapporter og forslag er projektets virkelige motor. Takket være jer er spillet blevet utroligt forbedret på få uger.
+---
 
-**RolemIAster bygges specifikt til jer.**
+# 🚀 VELKOMMEN TIL QWEN 3.8! NY HJERNE, NY MOTOR OG MASSER AF STRAMMEDE BOLTE
 
-*Tak for tålmodigheden, støtten, og må kritikerne være på jeres side!*
+## 🧠 En klogere rollespils-gamemaster
 
+Jeg har opdateret den lokale AI-generering til **Qwen 3.8**, et nyt spring fremad i forhold til den forrige Qwen 3.5-generation.
 
-*********************************************************************************
-# 📢 VI OPGRADERER TIL QWEN 3.5 + TURBO QUANT! NY MOTOR, NY TEKNOLOGI, NY ÆRA 🚀
-*********************************************************************************
+Men det ville være alt for nemt bare at skifte model og forvente, at alt fungerer bedre. Og desværre for min nattesøvn fungerer det ikke sådan.
 
-🚧 ARBEJDSOMRÅDE: LOBOTOMI FULDFØRT (OG DET VIRKER) 🧠🔧
-Hvad har jeg gang i?
-Jeg er ved at skifte spillets motor, og det er ikke en lille sag.
-Indtil nu, hver gang du spillede en tur, sendte systemet et "stort stykke" regler på 15.000 til 20.000 tokens til IA'en. Grundlæggende var det som at tvinge gamemasteren til at læse hele manualen igennem før hver sætning. 📚🥵
-Jeg har implementeret to teknologier, der arbejder sammen:
+Jeg har også gennemgået, hvordan spillet kommunikerer med den kunstige intelligens, hvordan det formidler reglerne til den, hvordan det fortolker dens svar, og hvordan det kontrollerer, at det, den fortæller, giver mening i spillet.
 
-1. 🧠 **TurboQuant — Komprimeret hukommelse**
-   - Jeg har integreret en teknologi fra Google (præsenteret på ICLR 2026), der komprimerer IA'ens hukommelse til næsten en tredjedel af dens oprindelige størrelse.
-   - Hvis du har en RTX fra 3000, 4000 eller 5000-serien, vil spillet automatisk udnytte den.
-   - ⚠️ **VIGTIG BEMÆRKNING OM AMD GPU'ER:** SELVOM DER ER INDIKATIONER PÅ, AT TURBO QUANT VIRKER PÅ AMD/INTEL-KORT (VULKAN), GIVER DET I PRAKSIS MANGE FEJL OG VIL DERFOR IKKE BLIVE IMPLEMENTERET FOR NU. VI HÅBER, AT FÆLLESSKABET GØR DET SAMME, OG AT VI SNART FÅR NYHEDER.
-   - **Resultat:** IA'en husker mere, mens den bruger mindre VRAM. Det er ren digital magi. ✨
+Målet er, at vores rollespils-gamemaster bliver bedre til blandt andet at:
 
-2. 📖 **Massiv kontekst (+200%)**
-   - Jeg har omskriver den konversationelle hukommelsesberegning kirurgisk: Nu læser spillet de tekniske specifikationer for hver model og beregner præcist, hvor meget der passer ind på din GPU.
-   - 9B-modellen går fra at huske ~36.000 ord til over ~110.000 på en GPU med 16 GB VRAM. 🚀
-   - Desuden har jeg hævet svargrænsen fra 4.096 til 8.192 tokens: længere fortællinger uden afbrydelser midt i en sætning.
+- 📖 Bevare den narrative sammenhæng og huske tidligere begivenheder.
+- 🌍 Respektere hvert verdens univers, særpræg og regler.
+- 🎭 Fortolke karakterer og skabe mere naturlige situationer.
+- ⚔️ Anvende kampmekanikker, evner og besværgelser korrekt.
+- 🎒 Håndtere inventar, udstyr, genstande og økonomi.
+- 🎲 Respektere dine beslutninger uden at tage kontrollen over din karakter.
 
-Det endelige resultat: En overlegen hastighed i de fleste tilfælde, lange spil, der ikke mister tråden, og en meget mere fokuseret (og ædru) IA. 🎯
+Kort sagt skal den lede eventyret og ikke genopfinde regelsættet, hver gang den får lyst.
 
-Virkeligheds-note (Disclaimer 🧐):
-Hvis selv giganterne fra Silicon Valley (Gemini, ChatGPT...) nogle gange ser lyserøde elefanter, vil min lokale model ikke være perfekt 100% af tiden. Men det er ikke længere "den berusede onkel til brylluppet" — nu er det en kompetent rollespils-gamemaster med et elefants hukommelse. 🐘
+## ⚙️ Fornyelse af AI-motoren
 
-Tak for tålmodigheden, mens jeg finjusterede skruerne! 🛠️✨
-*********************************************************************************
+Jeg har også opdateret den teknologiske kerne, der gør det muligt at køre den kunstige intelligens direkte på jeres computer.
 
-<!-- source_hash: 1f0f19c3 -->
+Denne opdatering indeholder forbedringer af inferensmotoren, hukommelseshåndteringen, kontekstbehandlingen og genereringen af svar.
+
+Blandt de vigtigste nyheder:
+
+- **Opdatering af llama.cpp-kernen** og dens komponenter til lokal afvikling.
+- **Bedre udnyttelse af den tilgængelige grafikhukommelse (VRAM)**.
+- **Optimering af behandlingen af instruktionerne**, som den kunstige intelligens modtager.
+- **Forbedringer af håndteringen af kontekstvinduet**, det vil sige mængden af information, AI'en kan håndtere på samme tid.
+- **Spekulativ generering (MTP)** i kompatible konfigurationer – en teknologi, der gør det muligt at forudsige og verificere flere dele af et svar for at fremskynde genereringen.
+- **Forbedret beskyttelse mod ufuldstændige svar**, samtidig med at motoren undgår unødigt at kassere svar, den faktisk godt kunne generere.
+
+Et af mine vigtigste mål er stadig at reducere ventetiden, især for dem af jer, der har grafikkort med mindre hukommelse.
+
+For lad os være ærlige: Det er én ting, at din karakter må vente tre dage på, at smeden bliver færdig med sit sværd. Noget helt andet er, hvis du også skal gøre det. 🔨
+
+## 📚 Mindre bureaukrati for gamemasteren, mere eventyr til dig
+
+En af RolemIAsters største udfordringer er at få en forholdsvis lille kunstig intelligens til at håndtere kompleksiteten i et helt rollespil.
+
+Det er ikke nok at bede den om at skrive en flot historie. Den skal forstå verdenen, karaktererne, deres relationer, reglerne, inventaret, konsekvenserne af dine handlinger og meget mere.
+
+Derfor har jeg brugt en betydelig mængde arbejde på at gennemgå spillets interne instruktioner, fjerne modsigelser og forbedre fordelingen af ansvar mellem den kunstige intelligens og selve spilmotoren.
+
+**Filosofien er enkel: AI'en skal stå for kreativiteten, og motoren skal tage sig af det, den kan beregne og kontrollere mere præcist.**
+
+Jo færre muligheder vi giver AI'en for at begå fejl med mekaniske detaljer, desto mere kan den koncentrere sig om det, vi virkelig er interesserede i: at skabe et godt eventyr.
+
+---
+
+# 🖥️ Hvilken AI-model bør jeg bruge?
+
+RolemIAster tilbyder lokale modeller i forskellige størrelser, så de kan tilpasses din computers ydeevne.
+
+- **🟢 Qwen 3.8 — 2B:** Det letteste alternativ. Prioriterer lavt ressourceforbrug og hastighed på bekostning af ræsonnement og forståelse.
+- **🟡 Qwen 3.8 — 4B:** En mellemvej for dem, der ønsker en balance mellem ydeevne og kvalitet.
+- **🔵 Qwen 3.8 — 9B:** Det anbefalede valg, hvis din hardware kan håndtere det. Giver bedre mulighed for at fortolke komplekse situationer, følge instruktioner og udvikle fortællingen.
+
+**Den største model er ikke altid det bedste valg til din computer.**
+
+Hvis du vælger en model, der overstiger dit grafikkorts kapacitet, skal en del af arbejdet udføres ved hjælp af andre systemressourcer, hvilket kan øge svartiden betydeligt.
+
+En mindre model, der kører problemfrit, kan give en langt bedre oplevelse end en stor model, der kun lige kan følge med.
+
+## ⚠️ Vigtige oplysninger om hardware
+
+### 🏠 Lokal tilstand — Ingen omkostninger pr. forespørgsel og større privatliv
+
+Den kunstige intelligens kører på din egen computer.
+
+Ydeevnen afhænger primært af dit grafikkort, den tilgængelige VRAM, den valgte model og mængden af kontekst, der skal behandles.
+
+Systemkravene angivet på Steam-siden er stadig den anbefalede rettesnor. Forbedringerne af motoren og tilgængeligheden af mindre modeller skal dog gøre det muligt for flere at spille på mere beskedne computere.
+
+RolemIAster understøtter forskellige accelerationsteknologier:
+
+- **NVIDIA:** acceleration via CUDA.
+- **AMD og Intel:** acceleration via Vulkan i kompatible konfigurationer.
+
+Ikke alle optimeringsteknologier er tilgængelige på alle grafikkort, og resultaterne er heller ikke ens.
+
+Husk også, at andre åbne programmer kan bruge grafikhukommelse, som spillet har brug for for at fungere korrekt.
+
+### ☁️ Cloud-tilstand — Ekstern kunstig intelligens
+
+Hvis du foretrækker at bruge eksterne AI-tjenester som Google Gemini, OpenAI, DeepSeek, Groq eller OpenRouter, kan du konfigurere dem direkte fra spillets AI-indstillingspanel.
+
+**Alle indstillinger for kunstig intelligens er nu låst op for alle spillere!** Det er ikke længere nødvendigt at bruge særlige kommandoer eller startparametre.
+
+I denne tilstand foregår AI-behandlingen på udbyderens servere, hvilket reducerer kravene til lokal hardware betydeligt.
+
+Du skal have internetadgang og konfigurere de relevante adgangsoplysninger. Nogle udbydere kan opkræve betaling eller have forbrugsgrænser afhængigt af den valgte tjeneste.
+
+---
+
+# 🤖 En lille dosis virkelighed
+
+Selvom vores rollespils-gamemaster er blevet meget bedre, er den stadig en kunstig intelligens.
+
+Og når det gælder lokal afvikling, taler vi om forholdsvis små modeller, der skal køre på en almindelig hjemmecomputer – ikke i et datacenter med så mange grafikkort, at de kunne opvarme en hel by.
+
+Hvis selv Silicon Valleys giganter med deres enorme infrastrukturer stadig har problemer med at skelne virkelighed fra en særligt overbevisende hallucination, kan du forestille dig, hvor stor en udfordring det er at få en hjemmemodel til at lede en hel rollespilskampagne.
+
+Den kan tage fejl, misforstå en situation, glemme en detalje eller træffe tvivlsomme narrative beslutninger.
+
+Mit arbejde består både i at forbedre dens ydeevne og i at opbygge et system, der begrænser disse fejl, opdager dem, når det er muligt, og forhindrer dem i at ødelægge jeres eventyr.
+
+**Målet er ikke, at den kunstige intelligens skal skrive en forudbestemt historie for jer, men at den skal kunne skabe en historie sammen med jer.**
+
+Det er netop denne frihed, der gør RolemIAster særligt, og samtidig gør det til et djævelsk kompliceret projekt at udvikle.
+
+---
+
+# ❤️ Forventningsafstemning og tilfredshedsgaranti
+
+Hvis du er nået hertil i forventning om et færdigt AAA-spil uden fejl, er vi ikke helt dér endnu.
+
+RolemIAster er et uafhængigt, eksperimenterende projekt i konstant udvikling. Nogle af de teknologier, det bygger på, udvikler sig så hurtigt, at det, der var en revolutionerende løsning i går, kan være et arkæologisk levn i dag.
+
+Hvis du synes, at spillet stadig er for ufærdigt til dig, eller at din computer ikke leverer den oplevelse, du havde forventet, har jeg fuld forståelse for, hvis du anmoder om en refundering i henhold til Steams vilkår.
+
+Jeg vil med glæde byde dig velkommen tilbage, når spillet er mere modent, og selvfølgelig lade dig betale de 40 eller 60 dollars, det måske kommer til at koste, når det er færdigt. 😉
+
+Den nuværende pris er min måde at takke dem på, der har valgt at støtte projektet fra de tidlige stadier.
+
+Til alle jer, der stadig er her, sender fejlrapporter, deler jeres eventyr, foreslår forbedringer og holder ud under vores virtuelle gamemasters lejlighedsvise eksistentielle kriser:
+
+**TAK.**
+
+Mange af de forbedringer, I nyder godt af i dag, findes netop, fordi en af jer tog sig tid til at forklare mig, hvad der ikke fungerede, eller hvordan det kunne fungere bedre.
+
+**RolemIAster bliver skabt til jer – ikke hen over hovedet på jer.**
+
+Og nu skal vi ikke tale mere om grafikkort, sprogmodeller og anden teknologisk heksekunst.
+
+Der er verdener, der skal udforskes, fangekældre, der skal plyndres, og frygtelige beslutninger, der skal træffes med fuldstændig uforudsigelige konsekvenser.
+
+*Må terningerne være med jer, og må jeres gamemaster ikke finde på at improvisere en drage midt i kroen!* 🐉🎲
+
+<!-- source_hash: 81929ee5 -->

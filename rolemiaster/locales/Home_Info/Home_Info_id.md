@@ -1,56 +1,160 @@
-# 📢 Pesan dari Pengembang (Akses Awal)
+# 📢 Pesan dari pengembang (Akses Awal)
 
-Selamat datang di RolemIAster. Sebelum Anda menyelami petualangan besar Anda berikutnya, saya ingin mencuri waktu satu menit untuk memperjelas beberapa hal (saya janji akan singkat, dadu sudah menunggu).
+Selamat datang di RolemIAster!
 
-Game ini dalam tahap **Akses Awal (Early Access)**.
-Saya adalah pengembang tunggal —ya, hanya saya, keyboard saya, dan berliter-liter kopi—, yang berarti saya melakukan semua yang saya bisa, tetapi terkadang tidak semua bisa saya selesaikan tepat waktu. Saya minta maaf sebelumnya jika saya membutuhkan waktu lama untuk memperbaiki bug yang sulit ditangkap, menerapkan fitur yang sangat Anda inginkan, atau merespons segera di Discord. Saya berusaha menyeimbangkan semuanya, tetapi saya belum memiliki tentakel tambahan.
+Sebelum kamu menyelami petualangan besar berikutnya, izinkan saya meminta waktumu sebentar untuk menyampaikan beberapa hal. Saya berjanji tidak akan lama… meskipun, sebagai pengembang permainan peran, kamu tentu tahu bahwa misi sampingan biasanya cenderung menjadi rumit. 🎲
 
-## ⚠️ Peringatan Penting tentang Perangkat Keras (Lokal vs Cloud)
-Ada dua cara untuk bermain, dan pengalaman Anda tergantung pada pilihan Anda:
+RolemIAster masih dalam **Akses Awal (Early Access)**.
 
-*   **Mode Lokal (Gratis, Pribadi):** Jika Anda ingin menjalankan AI di PC Anda sendiri, persyaratan toko (Minimal 8GB VRAM) adalah sakral untuk memulai dengan baik. Kurang dari itu, AI akan berjalan lambat atau bahkan mengunci komputer Anda. Ini murni matematika, bukan sihir, meskipun sekarang dengan Turbo Quant, ini bisa berubah menjadi lebih baik.
-*   **Mode Cloud (API Gemini, GPT, dll. hanya jika Anda memulai dengan perintah `--advanced`):** Di sini ceritanya berubah! Jika Anda mengkonfigurasi game untuk menggunakan layanan cloud (seperti Google Gemini atau OpenAI), pekerjaan berat dilakukan di server mereka, bukan di server Anda. Dalam mode ini, game berjalan lancar di hampir semua perangkat, karena kartu grafis Anda beristirahat.
+Di balik proyek ini, saya masih bekerja sendirian, ditemani papan ketik, jumlah kopi yang mengkhawatirkan, dan kecerdasan buatan yang terkadang tampak memiliki rencananya sendiri untuk menguasai dunia.
 
-## Manajemen Ekspektasi
-Jika Anda datang mengharapkan produksi AAA yang mulus, saya khawatir Anda berada di tempat yang salah (untuk saat ini). Game ini masih dalam tahap awal, dan sejujurnya, hanya orang-orang pemberani yang memahami dan mendukung proyek eksperimental semacam ini yang memiliki kesabaran untuk menikmatinya saat ini.
+Permainan ini telah berkembang pesat sejak versi-versi awalnya. Banyak mekaniknya telah ditinjau ulang, beberapa dibangun kembali dari dasar, dan sebagian lagi langsung dikirim ke pemakaman ide-ide buruk.
 
-## Jaminan Kepuasan
-Jika Anda merasa game ini masih terlalu mentah untuk Anda atau perangkat keras Anda terlalu terbebani, tidak ada yang akan marah jika Anda meminta pengembalian dana. Sebaliknya, saya akan senang menyambut Anda kembali di masa depan —dan Anda membayar 40 atau 60 USD ketika game sudah dipoles dan selesai 😉—. Harga saat ini adalah hadiah bagi Anda yang telah mempercayai saya pada tahap ini.
+Masih banyak yang harus dikerjakan, tetapi setiap pembaruan membawa kita semakin dekat dengan permainan yang selalu ingin saya buat dan yang telah dibantu oleh banyak dari kalian untuk saya wujudkan.
 
-Dengan itu, rasa terima kasih saya tak terbatas kepada Anda yang memutuskan untuk tetap bertahan. Laporan dan saran Anda adalah mesin penggerak nyata proyek ini. Berkat Anda, game ini telah meningkat pesat dalam beberapa minggu.
+---
 
-**RolemIAster sedang dibangun khusus untuk Anda.**
+# 🚀 SELAMAT DATANG DI QWEN 3.8! OTAK BARU, MESIN BARU, DAN BANYAK BAUT YANG DIKENCANGKAN
 
-*Terima kasih atas kesabaran, dukungan, dan semoga para kritikus berpihak pada Anda!*
+## 🧠 Pemandu permainan peran yang lebih cerdas
 
+Saya telah memperbarui generasi kecerdasan buatan lokal ke **Qwen 3.8**, sebuah lompatan baru dibandingkan generasi Qwen 3.5 sebelumnya.
 
-*********************************************************************************
-# 📢 KAMI MEMPERBARUI KE QWEN 3.5 + TURBO QUANT! MESIN BARU, TEKNOLOGI BARU, ERA BARU 🚀
-*********************************************************************************
+Namun, mengganti model dan berharap semuanya berjalan lebih baik tentu terlalu mudah. Sayangnya, hal ini tidak semudah itu—terutama bagi jam tidur saya.
 
-🚧 ZONA PEMBANGUNAN: LOBOTOMI SELESAI (DAN BERHASIL) 🧠🔧
-Apa yang sedang saya kerjakan?
-Saya sedang mengganti mesin game, dan itu bukan pekerjaan mudah.
-Hingga kini, setiap kali Anda memainkan satu giliran, sistem akan memberikan AI "bongkahan" aturan dengan 15.000 hingga 20.000 token. Pada dasarnya, ini seperti memaksa master untuk membaca seluruh buku panduan sebelum setiap kalimat. 📚🥵
-Saya telah mengimplementasikan dua teknologi yang bekerja sama:
+Saya juga telah meninjau cara permainan berkomunikasi dengan kecerdasan buatan, menyampaikan aturan kepadanya, menafsirkan jawabannya, serta memastikan bahwa hal-hal yang diceritakannya masuk akal dalam permainan.
 
-1. 🧠 **TurboQuant — Memori terkompresi**
-   - Saya mengintegrasikan teknologi dari Google (dipresentasikan di ICLR 2026) yang mengompresi memori AI hingga hampir sepertiga dari ukuran aslinya.
-   - Jika Anda memiliki RTX seri 3000, 4000, atau 5000, game akan memanfaatkannya secara otomatis.
-   - ⚠️ **CATATAN PENTING TENTANG GPU AMD:** MESKIPUN ADA INDIKASI TURBO QUANT BERFUNGSI DI KARTU AMD/INTEL (VULKAN), DALAM PRAKTIKNYA TERJADI BANYAK KESALAHAN DAN OLEH KARENA ITU UNTUK SAAT INI BELUM AKAN DIIMPLEMENTASIKAN. KAMI BERHARAP KOMUNITAS DAPAT MELAKUKAN HAL YANG SAMA DAN KITA SEGERA MENDAPATKAN BERITA.
-   - **Hasil:** AI mengingat lebih banyak dengan VRAM yang lebih sedikit. Ini murni sihir digital. ✨
+Tujuannya adalah agar pemandu permainan peran kita lebih andal dalam hal-hal seperti:
 
-2. 📖 **Konteks masif (+200%)**
-   - Saya menulis ulang perhitungan memori percakapan secara bedah: sekarang game membaca spesifikasi teknis setiap model dan menghitung dengan tepat berapa banyak yang muat di GPU Anda.
-   - Model 9B beralih dari mengingat ~36.000 kata menjadi lebih dari ~110.000 pada GPU dengan 16GB VRAM. 🚀
-   - Selain itu, saya menaikkan batas respons dari 4.096 menjadi 8.192 token: narasi yang lebih panjang tanpa terputus di tengah kalimat.
+- 📖 Menjaga konsistensi narasi dan mengingat kejadian sebelumnya.
+- 🌍 Menghormati latar, keunikan, dan aturan setiap dunia.
+- 🎭 Memerankan karakter dan mengembangkan situasi dengan lebih alami.
+- ⚔️ Menerapkan mekanik pertarungan, kemampuan, dan mantra dengan benar.
+- 🎒 Mengelola inventaris, perlengkapan, barang, dan ekonomi.
+- 🎲 Menghormati keputusanmu tanpa mengambil alih kendali atas karaktermu.
 
-Hasil akhir: Kecepatan yang lebih tinggi dalam banyak kasus, permainan panjang yang tidak kehilangan alur, dan AI yang jauh lebih fokus (dan sadar). 🎯
+Singkatnya, biarkan ia memandu petualangan, bukan mengarang ulang aturan setiap kali ia mau.
 
-Catatan Realitas (Penafian 🧐):
-Jika raksasa dari Silicon Valley (Gemini, ChatGPT...) terkadang melihat gajah merah muda, model lokal saya tidak akan sempurna 100% setiap saat. Tetapi sekarang bukan lagi "paman mabuk di pesta pernikahan" — sekarang dia adalah Master RPG yang kompeten dengan ingatan gajah sungguhan. 🐘
+## ⚙️ Pembaruan mesin kecerdasan buatan
 
-Terima kasih atas kesabaran Anda saat saya menyesuaikan baut dan mur! 🛠️✨
-*********************************************************************************
+Saya juga telah memperbarui inti teknologi yang memungkinkan kecerdasan buatan dijalankan langsung di komputer kalian.
 
-<!-- source_hash: 1f0f19c3 -->
+Pembaruan ini menghadirkan peningkatan pada mesin inferensi, pengelolaan memori, pemrosesan konteks, dan pembuatan jawaban.
+
+Di antara hal-hal baru yang utama:
+
+- **Pembaruan inti llama.cpp** dan komponen untuk menjalankannya secara lokal.
+- **Pemanfaatan memori grafis (VRAM) yang tersedia dengan lebih baik.**
+- **Optimalisasi pemrosesan instruksi** yang diterima kecerdasan buatan.
+- **Peningkatan pengelolaan jendela konteks**, yaitu jumlah informasi yang dapat diproses AI secara bersamaan.
+- **Pembuatan spekulatif (MTP)** pada konfigurasi yang kompatibel, teknologi yang memungkinkan beberapa bagian jawaban diprediksi dan diverifikasi untuk mempercepat proses pembuatannya.
+- **Peningkatan perlindungan terhadap jawaban yang tidak lengkap**, sekaligus mencegah mesin membuang jawaban yang sebenarnya dapat dihasilkannya tanpa alasan.
+
+Salah satu tujuan utama saya tetap mengurangi waktu tunggu, terutama bagi kalian yang memiliki kartu grafis dengan memori lebih sedikit.
+
+Karena, jujur saja, karakter kalian mungkin harus menunggu tiga hari sampai pandai besi menyelesaikan pedangnya, tetapi menunggu selama itu sendiri tentu lain ceritanya. 🔨
+
+## 📚 Lebih sedikit birokrasi bagi pemandu, lebih banyak petualangan untukmu
+
+Salah satu tantangan terbesar RolemIAster adalah membuat kecerdasan buatan yang relatif kecil mampu mengelola kompleksitas permainan peran yang lengkap.
+
+Tidak cukup hanya menyuruhnya menulis cerita yang indah. Ia harus memahami dunia, karakter, hubungan mereka, aturan, inventaris, konsekuensi tindakanmu, dan masih banyak lagi.
+
+Karena itu, saya telah mencurahkan banyak waktu untuk meninjau instruksi internal permainan, menghilangkan kontradiksi, dan membagi tanggung jawab antara kecerdasan buatan dan mesin permainan dengan lebih baik.
+
+**Prinsipnya sederhana: biarkan AI menangani kreativitas dan biarkan mesin menangani hal-hal yang dapat dihitung dan diperiksa dengan lebih akurat.**
+
+Semakin sedikit kesempatan yang kita berikan kepada AI untuk membuat kesalahan dalam urusan mekanik, semakin besar kemampuannya untuk berfokus pada hal yang benar-benar penting bagi kita: membangun petualangan yang seru.
+
+---
+
+# 🖥️ Model kecerdasan buatan mana yang sebaiknya saya gunakan?
+
+RolemIAster menyediakan berbagai ukuran model lokal agar dapat disesuaikan dengan kemampuan perangkat kalian.
+
+- **🟢 Qwen 3.8 — 2B:** Pilihan paling ringan. Mengutamakan penggunaan sumber daya yang rendah dan kecepatan, dengan konsekuensi kemampuan penalaran dan pemahaman yang lebih terbatas.
+- **🟡 Qwen 3.8 — 4B:** Pilihan menengah bagi mereka yang mencari keseimbangan antara kinerja dan kualitas.
+- **🔵 Qwen 3.8 — 9B:** Pilihan yang disarankan jika perangkat keras kalian mendukungnya. Model ini lebih mampu menafsirkan situasi kompleks, mengikuti instruksi, dan mengembangkan narasi.
+
+**Model terbesar tidak selalu menjadi pilihan terbaik untuk perangkat kalian.**
+
+Jika kalian memilih model yang melampaui kemampuan kartu grafis, sebagian pekerjaan harus dilakukan dengan sumber daya sistem lainnya. Hal ini dapat meningkatkan waktu respons secara signifikan.
+
+Model yang lebih kecil dan berjalan lancar dapat memberikan pengalaman yang jauh lebih menyenangkan dibandingkan model besar yang berjalan tersendat-sendat.
+
+## ⚠️ Informasi penting tentang perangkat keras
+
+### 🏠 Mode lokal — Tanpa biaya per permintaan dan dengan privasi lebih baik
+
+Kecerdasan buatan berjalan di komputer kalian sendiri.
+
+Kinerjanya terutama bergantung pada kartu grafis, VRAM yang tersedia, model yang dipilih, dan banyaknya konteks yang harus diproses.
+
+Persyaratan yang tercantum di toko Steam tetap menjadi acuan yang disarankan. Meski begitu, peningkatan pada mesin serta tersedianya model yang lebih kecil bertujuan memperluas kesempatan untuk menikmati permainan ini di komputer dengan spesifikasi yang lebih sederhana.
+
+RolemIAster mendukung berbagai teknologi akselerasi:
+
+- **NVIDIA:** akselerasi melalui CUDA.
+- **AMD dan Intel:** akselerasi melalui Vulkan pada konfigurasi yang kompatibel.
+
+Tidak semua teknologi pengoptimalan tersedia di semua kartu grafis, dan hasilnya pun tidak selalu sama.
+
+Perlu diingat juga bahwa program lain yang sedang terbuka mungkin menggunakan memori grafis yang dibutuhkan permainan agar dapat berjalan dengan baik.
+
+### ☁️ Mode Cloud — Kecerdasan buatan eksternal
+
+Jika kalian memilih layanan kecerdasan buatan eksternal seperti Google Gemini, OpenAI, DeepSeek, Groq, atau OpenRouter, kalian dapat mengaturnya langsung melalui panel pengaturan AI dalam permainan.
+
+**Semua opsi pengaturan kecerdasan buatan kini terbuka untuk semua pemain!** Kalian tidak perlu lagi menggunakan perintah khusus atau parameter peluncuran.
+
+Dalam mode ini, pemrosesan kecerdasan buatan dilakukan di server penyedia sehingga kebutuhan perangkat keras lokal berkurang secara signifikan.
+
+Kalian memerlukan koneksi Internet dan harus mengatur kredensial yang sesuai. Beberapa penyedia mungkin mengenakan biaya atau membatasi penggunaan, bergantung pada layanan yang dipilih.
+
+---
+
+# 🤖 Sedikit kenyataan
+
+Sehebat apa pun peningkatan pemandu permainan peran kita, ia tetaplah kecerdasan buatan.
+
+Untuk penggunaan lokal, kita berbicara tentang model yang relatif kecil dan harus berjalan di komputer rumahan, bukan di pusat data dengan begitu banyak kartu grafis sampai-sampai bisa menghangatkan seluruh kota.
+
+Bahkan raksasa Silicon Valley dengan infrastruktur mereka yang luar biasa masih kesulitan membedakan kenyataan dari halusinasi yang sangat meyakinkan. Jadi, bayangkan tantangan untuk membuat model rumahan memandu sebuah kampanye permainan peran yang lengkap.
+
+Model ini bisa saja keliru, salah menafsirkan situasi, melupakan detail, atau membuat keputusan naratif yang patut dipertanyakan.
+
+Tugas saya bukan hanya meningkatkan kinerjanya, tetapi juga membangun sistem yang mengurangi kesalahan tersebut, mendeteksinya jika memungkinkan, dan mencegahnya merusak petualangan kalian.
+
+**Tujuannya bukan agar kecerdasan buatan menuliskan cerita yang sudah ditentukan untuk kalian, melainkan agar ia dapat membangun cerita bersama kalian.**
+
+Kebebasan itulah yang membuat RolemIAster istimewa sekaligus menjadikannya proyek yang sangat rumit untuk dikembangkan.
+
+---
+
+# ❤️ Menetapkan ekspektasi dan jaminan kepuasan
+
+Jika kalian sampai di sini dengan harapan menemukan produksi AAA yang sudah selesai sepenuhnya dan bebas dari kesalahan, kami belum sampai di tahap itu.
+
+RolemIAster adalah proyek independen, eksperimental, dan terus berkembang. Sebagian teknologinya berkembang begitu cepat hingga solusi revolusioner kemarin bisa saja menjadi peninggalan purbakala hari ini.
+
+Jika kalian merasa permainan ini masih terlalu mentah, atau perangkat kalian tidak memberikan pengalaman yang diharapkan, saya sepenuhnya mengerti jika kalian meminta pengembalian dana sesuai ketentuan Steam.
+
+Saya akan senang menyambut kalian kembali saat permainan ini sudah lebih matang dan, tentu saja, ketika kalian membayar 40 atau 60 dolar yang mungkin menjadi harganya saat sudah selesai nanti. 😉
+
+Harga saat ini adalah cara saya berterima kasih kepada kalian yang telah memutuskan untuk mempercayai proyek ini sejak tahap-tahap awalnya.
+
+Kepada semua yang masih di sini, mengirimkan laporan bug, membagikan petualangan, mengusulkan peningkatan, dan bersabar menghadapi krisis eksistensial sesekali dari pemandu virtual kita:
+
+**TERIMA KASIH.**
+
+Banyak peningkatan yang kalian nikmati hari ini terwujud karena salah satu dari kalian bersedia menjelaskan kepada saya apa yang tidak berjalan dengan baik atau bagaimana hal itu bisa diperbaiki.
+
+**RolemIAster dibuat khusus untuk kalian, bukan tanpa melibatkan kalian.**
+
+Dan sekarang, mari berhenti membicarakan kartu grafis, model bahasa, dan segala macam sihir teknologi lainnya.
+
+Ada dunia untuk dijelajahi, ruang bawah tanah untuk dijarah, dan keputusan buruk untuk diambil dengan konsekuensi yang benar-benar tak terduga.
+
+*Semoga dadu selalu berpihak kepada kalian dan semoga pemandu kalian tidak tiba-tiba menghadirkan naga di tengah kedai!* 🐉🎲
+
+<!-- source_hash: 81929ee5 -->

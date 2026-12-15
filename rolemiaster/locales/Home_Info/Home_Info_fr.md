@@ -1,56 +1,160 @@
-# 📢 Message du Développeur (Accès Anticipé)
+# 📢 Message du développeur (Accès anticipé)
 
-Bienvenue sur RolemIAster. Avant de plonger dans votre prochaine grande aventure, je veux vous voler une minute pour éclaircir quelques points (promis, je serai bref, les dés vous attendent).
+Bienvenue dans RolemIAster !
 
-Ce jeu est en phase d'**Accès Anticipé (Early Access)**.
-Je suis un développeur solitaire — oui, juste moi, mon clavier et des litres de café — ce qui signifie que je fais de mon mieux, mais parfois je n'y arrive pas à temps pour tout. Je m'excuse d'avance si je tarde à corriger un bug récalcitrant, à implémenter cette fonctionnalité que vous attendez avec impatience, ou à répondre immédiatement sur Discord. Je jongle, mais je n'ai pas encore développé de tentacules supplémentaires.
+Avant que vous ne vous lanciez dans votre prochaine grande aventure, j’aimerais vous prendre une minute pour vous parler de quelques petites choses. Promis, je serai bref… même si, comme vous le savez, les quêtes secondaires ont tendance à se compliquer quand on développe un jeu de rôle. 🎲
 
-## ⚠️ Avis Important sur le Matériel (Local vs Cloud)
-Il existe deux façons de jouer, et votre expérience dépendra de celle que vous choisirez :
+RolemIAster est toujours en **Accès anticipé (Early Access)**.
 
-*   **Mode Local (Gratuit, Privé) :** Si vous souhaitez exécuter l'IA sur votre propre PC, les exigences de la boutique (8 Go de VRAM minimum) sont sacrées pour bien démarrer. Moins que cela, et l'IA traînera ou bloquera votre machine. C'est de la pure mathématique, pas de la magie, bien qu'avec Turbo Quant, cela puisse changer pour le mieux.
-*   **Mode Cloud (API Gemini, GPT, etc. uniquement si vous démarrez avec la commande `--advanced`) :** Ici, le film change ! Si vous configurez le jeu pour utiliser des services cloud (comme Google Gemini ou OpenAI), le gros du travail est effectué sur leurs serveurs, pas sur le vôtre. Dans ce mode, le jeu fonctionne de manière fluide sur pratiquement n'importe quel appareil, car votre carte graphique se repose.
+Derrière ce projet, je suis toujours seul, accompagné de mon clavier, de quantités inquiétantes de café et d’une intelligence artificielle qui semble parfois avoir ses propres projets de domination mondiale.
 
-## Gestion des Attentes
-Si vous vous attendiez à une superproduction AAA sans défauts, j'ai bien peur que vous soyez au mauvais endroit (pour l'instant). Le jeu est dans une phase précoce, et honnêtement, seuls les plus courageux qui comprennent et soutiennent ce type de projets expérimentaux auront la patience d'en profiter dès maintenant.
+Le jeu a énormément évolué depuis ses premières versions. Bon nombre de ses mécaniques ont été revues, d’autres reconstruites de fond en comble, et certaines ont tout bonnement été envoyées au cimetière des mauvaises idées.
 
-## Garantie de Satisfaction
-Si vous avez l'impression que le jeu est trop vert pour vous ou que votre matériel souffre trop, personne ne vous en voudra si vous demandez un remboursement. Au contraire, je serai ravi de vous accueillir de nouveau à l'avenir — et que vous payiez 40 ou 60 USD lorsque le jeu sera peaufiné et terminé 😉—. Le prix actuel est un cadeau pour votre confiance à ce stade.
+Il reste encore du travail, mais chaque mise à jour nous rapproche du jeu que j’ai toujours voulu créer et que vous m’avez aidé à définir.
 
-Cela dit, ma gratitude est infinie pour ceux qui décident de rester. Vos rapports et suggestions sont le véritable moteur de ce projet. Grâce à vous, le jeu s'est considérablement amélioré en quelques semaines.
+---
 
-**RolemIAster se construit sur mesure pour vous.**
+# 🚀 BIENVENUE DANS QWEN 3.8 ! NOUVEAU CERVEAU, NOUVEAU MOTEUR ET BEAUCOUP DE BOULONS RESSERRÉS
 
-*Merci pour votre patience, votre soutien et que les critiques soient de votre côté !*
+## 🧠 Un maître du jeu plus intelligent
 
+J’ai mis à jour la génération d’intelligence artificielle locale vers **Qwen 3.8**, une nouvelle avancée par rapport à la génération précédente, Qwen 3.5.
 
-*********************************************************************************
-# 📢 MISE À JOUR VERS QWEN 3.5 + TURBO QUANT ! NOUVEAU MOTEUR, NOUVELLE TECHNOLOGIE, NOUVELLE ÈRE 🚀
-*********************************************************************************
+Mais changer de modèle et espérer que tout fonctionne mieux serait trop facile. Et, malheureusement pour mes heures de sommeil, ça ne marche pas comme ça.
 
-🚧 ZONE DE TRAVAUX : LOBOTOMIE TERMINÉE (ET ELLE FONCTIONNE) 🧠🔧
-Sur quoi je travaille ?
-Je suis en train de changer le moteur du jeu, et ce n'est pas une mince affaire.
-Jusqu'à présent, chaque fois que vous jouiez un tour, le système envoyait à l'IA un "gros pavé" de règles de 15 000 à 20 000 tokens. En gros, c'était comme obliger le maître de jeu à relire tout le manuel avant chaque phrase. 📚🥵
-J'ai implémenté deux technologies qui travaillent en équipe :
+J’ai également revu la façon dont le jeu communique avec l’intelligence artificielle : comment il lui transmet les règles, interprète ses réponses et vérifie que ce qu’elle raconte a du sens dans le cadre de la partie.
 
-1. 🧠 **TurboQuant — La mémoire compressée**
-   - J'ai intégré une technologie de Google (présentée à l'ICLR 2026) qui compresse la mémoire de l'IA à près d'un tiers de sa taille d'origine.
-   - Si vous avez une RTX des séries 3000, 4000 ou 5000, le jeu en profitera automatiquement.
-   - ⚠️ **NOTE IMPORTANTE SUR LES GPU AMD :** BIEN QU'IL Y AIT DES INDICATIONS DE FONCTIONNEMENT DE TURBO QUANT SUR LES CARTES AMD/INTEL (VULKAN), EN PRATIQUE, CELA CAUSE BEAUCOUP D'ERREURS ET PAR CONSÉQUENT, POUR L'INSTANT, IL NE SERA PAS IMPLÉMENTÉ. NOUS ESPÉRONS QUE LA COMMUNAUTÉ FERA SON PROPRE TRAVAIL ET QUE NOUS AURONS DES NOUVELLES BIENTÔT.
-   - **Résultat :** L'IA se souvient de plus en utilisant moins de VRAM. C'est de la pure magie numérique. ✨
+L’objectif est de rendre notre maître du jeu plus compétent pour :
 
-2. 📖 **Contexte massif (+200%)**
-   - J'ai réécrit le calcul de la mémoire conversationnelle de manière chirurgicale : le jeu lit désormais les spécifications techniques de chaque modèle et calcule avec précision ce qui rentre sur votre GPU.
-   - Le modèle 9B passe de se souvenir d'environ 36 000 mots à plus de 110 000 mots sur un GPU avec 16 Go de VRAM. 🚀
-   - De plus, j'ai augmenté la limite de réponse de 4 096 à 8 192 tokens : des narrations plus longues sans coupures en plein milieu d'une phrase.
+- 📖 Préserver la cohérence narrative et se souvenir des événements précédents.
+- 🌍 Respecter le cadre, les particularités et les règles de chaque univers.
+- 🎭 Interpréter les personnages et développer des situations plus naturelles.
+- ⚔️ Appliquer correctement les mécaniques de combat, les compétences et les sorts.
+- 🎒 Gérer les inventaires, l’équipement, les objets et l’économie.
+- 🎲 Respecter vos décisions sans prendre le contrôle de votre personnage.
 
-Le résultat final : Une vitesse accrue dans la plupart des cas, des parties longues qui ne perdent pas le fil, et une IA beaucoup plus concentrée (et sobre). 🎯
+En bref, qu’il se consacre à diriger l’aventure au lieu de réinventer le règlement chaque fois que ça lui chante.
 
-Note de Réalité (Avis de non-responsabilité 🧐) :
-Si même les géants de la Silicon Valley (Gemini, ChatGPT...) voient parfois des éléphants roses, mon modèle local ne sera pas parfait à 100 % du temps. Mais ce n'est plus le "type bourré à la fête" — c'est maintenant un Maître de Jeu compétent avec la mémoire d'un véritable éléphant. 🐘
+## ⚙️ Modernisation du moteur d’intelligence artificielle
 
-Merci pour votre patience pendant que j'ajustais les rouages ! 🛠️✨
-*********************************************************************************
+J’ai également mis à jour le cœur technologique qui permet d’exécuter l’intelligence artificielle directement sur votre ordinateur.
 
-<!-- source_hash: 1f0f19c3 -->
+Cette mise à jour apporte des améliorations au moteur d’inférence, à la gestion de la mémoire, au traitement du contexte et à la génération des réponses.
+
+Parmi les principales nouveautés :
+
+- **Mise à jour du cœur de llama.cpp** et de ses composants d’exécution locale.
+- **Meilleure utilisation de la mémoire graphique (VRAM)** disponible.
+- **Optimisation du traitement des instructions** reçues par l’intelligence artificielle.
+- **Amélioration de la gestion de la fenêtre de contexte**, c’est-à-dire la quantité d’informations que l’IA peut traiter simultanément.
+- **Génération spéculative (MTP)** dans les configurations compatibles : cette technologie permet d’anticiper et de vérifier plusieurs fragments d’une réponse afin d’accélérer sa génération.
+- **Amélioration des protections contre les réponses incomplètes**, tout en évitant que le moteur écarte inutilement des réponses qu’il pourrait générer.
+
+L’un de mes principaux objectifs reste de réduire les temps d’attente, surtout pour ceux d’entre vous qui possédez des cartes graphiques avec moins de mémoire.
+
+Parce que, soyons honnêtes, c’est une chose d’attendre trois jours que le forgeron termine l’épée de votre personnage, et c’en est une autre de devoir attendre vous aussi. 🔨
+
+## 📚 Moins de paperasse pour le maître du jeu, plus d’aventure pour vous
+
+L’un des plus grands défis de RolemIAster consiste à permettre à une intelligence artificielle relativement petite de gérer toute la complexité d’un jeu de rôle complet.
+
+Il ne suffit pas de lui demander d’écrire une jolie histoire. Elle doit comprendre l’univers, les personnages, leurs relations, les règles, l’inventaire, les conséquences de vos actions, et bien plus encore.
+
+C’est pourquoi j’ai consacré beaucoup de travail à revoir les instructions internes du jeu, à éliminer les contradictions et à mieux répartir les responsabilités entre l’intelligence artificielle et le moteur lui-même.
+
+**La philosophie est simple : laisser l’IA s’occuper de la créativité et le moteur de ce qu’il peut calculer et vérifier avec plus de précision.**
+
+Moins nous donnons à l’IA l’occasion de se tromper sur des questions mécaniques, plus elle peut se consacrer à ce qui nous intéresse vraiment : construire une bonne aventure.
+
+---
+
+# 🖥️ Quel modèle d’intelligence artificielle choisir ?
+
+RolemIAster propose plusieurs tailles de modèles locaux pour s’adapter aux capacités de votre équipement.
+
+- **🟢 Qwen 3.8 — 2B :** L’option la plus légère. Elle privilégie une faible consommation de ressources et la rapidité, au prix d’une capacité de raisonnement et de compréhension moindre.
+- **🟡 Qwen 3.8 — 4B :** Une option intermédiaire pour celles et ceux qui recherchent un équilibre entre performances et qualité.
+- **🔵 Qwen 3.8 — 9B :** L’option recommandée si votre matériel le permet. Elle offre de meilleures capacités pour interpréter les situations complexes, suivre les instructions et développer la narration.
+
+**Le modèle le plus volumineux n’est pas toujours le meilleur choix pour votre équipement.**
+
+Si vous sélectionnez un modèle qui dépasse les capacités de votre carte graphique, une partie du travail devra être effectuée à l’aide d’autres ressources système, ce qui peut considérablement augmenter les temps de réponse.
+
+Un modèle plus petit qui tourne sans difficulté peut offrir une expérience bien plus agréable qu’un gros modèle qui peine à avancer.
+
+## ⚠️ Informations importantes sur le matériel
+
+### 🏠 Mode local — Sans frais par requête et avec une meilleure confidentialité
+
+L’intelligence artificielle s’exécute sur votre propre ordinateur.
+
+Les performances dépendront principalement de votre carte graphique, de la mémoire VRAM disponible, du modèle sélectionné et de la quantité de contexte à traiter.
+
+La configuration requise indiquée sur la boutique Steam reste la référence recommandée. Toutefois, les améliorations apportées au moteur et la disponibilité de modèles plus petits visent à permettre de profiter du jeu sur des équipements plus modestes.
+
+RolemIAster propose différentes technologies d’accélération :
+
+- **NVIDIA :** accélération via CUDA.
+- **AMD et Intel :** accélération via Vulkan dans les configurations compatibles.
+
+Toutes les technologies d’optimisation ne sont pas disponibles sur toutes les cartes graphiques, et elles n’offrent pas les mêmes résultats.
+
+N’oubliez pas non plus que d’autres programmes ouverts peuvent utiliser de la mémoire graphique dont le jeu a besoin pour fonctionner correctement.
+
+### ☁️ Mode Cloud — Intelligence artificielle externe
+
+Si vous préférez utiliser des services d’intelligence artificielle externes, comme Google Gemini, OpenAI, DeepSeek, Groq ou OpenRouter, vous pouvez les configurer directement depuis le panneau de configuration de l’IA du jeu.
+
+**Toutes les options de configuration de l’intelligence artificielle sont désormais débloquées pour tous les joueurs !** Il n’est plus nécessaire d’utiliser des commandes spéciales ni des paramètres de lancement.
+
+Dans ce mode, le traitement de l’intelligence artificielle est effectué sur les serveurs du fournisseur, ce qui réduit considérablement les exigences matérielles locales.
+
+Vous aurez besoin d’une connexion Internet et devrez configurer les identifiants correspondants. Certains fournisseurs peuvent appliquer des frais ou des limites d’utilisation selon le service souscrit.
+
+---
+
+# 🤖 Une petite dose de réalité
+
+Même si notre maître du jeu s’est beaucoup amélioré, il reste une intelligence artificielle.
+
+Et, dans le cas de l’exécution locale, nous parlons de modèles relativement petits, qui doivent fonctionner sur un ordinateur domestique, et non dans un centre de données équipé de suffisamment de cartes graphiques pour chauffer une ville entière.
+
+Si même les géants de la Silicon Valley, avec leurs infrastructures colossales, ont toujours du mal à distinguer la réalité d’une hallucination particulièrement convaincante, imaginez le défi que représente le fait de faire diriger une campagne complète de jeu de rôle par un modèle domestique.
+
+Il peut se tromper, mal interpréter une situation, oublier un détail ou prendre des décisions narratives discutables.
+
+Mon travail consiste autant à améliorer ses performances qu’à construire un système qui limite ces erreurs, les détecte lorsque c’est possible et évite qu’elles ne gâchent votre aventure.
+
+**L’objectif n’est pas que l’intelligence artificielle écrive pour vous une histoire prédéfinie, mais qu’elle soit capable de construire une histoire avec vous.**
+
+Cette liberté est précisément ce qui rend RolemIAster si spécial et, en même temps, ce qui en fait un projet diaboliquement compliqué à développer.
+
+---
+
+# ❤️ Gérer ses attentes et garantie de satisfaction
+
+Si vous êtes arrivé jusqu’ici en vous attendant à trouver une superproduction AAA entièrement terminée et sans erreur, nous n’en sommes pas encore là.
+
+RolemIAster est un projet indépendant, expérimental et en constante évolution. Certaines technologies progressent si vite qu’une solution révolutionnaire hier peut devenir une relique archéologique aujourd’hui.
+
+Si vous estimez que le jeu est encore trop immature pour vous ou que votre équipement ne vous offre pas l’expérience attendue, je comprendrai parfaitement que vous demandiez un remboursement conformément aux conditions de Steam.
+
+Je serai ravi de vous retrouver quand le jeu sera plus abouti et, bien sûr, que vous payiez alors les 40 ou 60 dollars qu’il pourrait coûter une fois terminé. 😉
+
+Le prix actuel est ma façon de remercier celles et ceux qui ont choisi de faire confiance à ce projet dès ses débuts.
+
+À tous ceux qui sont encore là, à envoyer des rapports de bugs, à partager leurs aventures, à proposer des améliorations et à supporter les crises existentielles occasionnelles de notre maître du jeu virtuel :
+
+**MERCI.**
+
+Bon nombre des améliorations dont vous profitez aujourd’hui existent justement parce que certains d’entre vous ont pris le temps de m’expliquer ce qui ne fonctionnait pas ou comment cela pourrait mieux fonctionner.
+
+**RolemIAster est conçu sur mesure pour vous, et non sans tenir compte de vous.**
+
+Et maintenant, arrêtons de parler de cartes graphiques, de modèles de langage et autres sorcelleries technologiques.
+
+Des mondes attendent d’être explorés, des donjons d’être pillés et des décisions terribles d’être prises, avec des conséquences absolument imprévisibles.
+
+*Que les dés soient avec vous, et que votre maître du jeu ne décide pas d’improviser un dragon en plein milieu de la taverne !* 🐉🎲
+
+<!-- source_hash: 81929ee5 -->

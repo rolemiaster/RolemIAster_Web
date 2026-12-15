@@ -1,56 +1,160 @@
-# 📢 Komunikat od Dewelopera (Wczesny Dostęp)
+# 📢 Wiadomość od dewelopera (Wczesny dostęp)
 
-Witaj w RolemIAster. Zanim zanurzysz się w swoją następną wielką przygodę, chciałbym zająć Ci minutę, aby wyjaśnić kilka spraw (obiecuję być krótki, kości już na Ciebie czekają).
+Witajcie w RolemIAster!
 
-Ta gra jest w fazie **Wczesnego Dostępu (Early Access)**.
-Jestem jednoosobowym deweloperem — tak, tylko ja, mój klawiatura i litry kawy — co oznacza, że robię wszystko, co w mojej mocy, ale czasem nie nadążam ze wszystkim. Z góry przepraszam, jeśli naprawa jakiegoś nieuchwytnego błędu, wdrożenie funkcji, której bardzo pragniesz, lub natychmiastowa odpowiedź na Discordzie zajmie mi trochę czasu. Robię żonglerkę, ale jeszcze nie wyrosły mi dodatkowe macki.
+Zanim zanurzycie się w kolejną wielką przygodę, chciałbym ukraść wam minutę i opowiedzieć o kilku rzeczach. Obiecuję, że się streszczę… choć, jak wiecie, przygody poboczne mają tendencję do komplikowania się, zwłaszcza gdy jest się twórcą gry RPG. 🎲
 
-## ⚠️ Ważna Informacja o Sprzęcie (Lokalnie vs Chmura)
-Są dwa sposoby gry, a Twoje wrażenia zależą od tego, który wybierzesz:
+RolemIAster nadal znajduje się we **Wczesnym dostępie (Early Access)**.
 
-*   **Tryb Lokalny (Darmowy, Prywatny):** Jeśli chcesz uruchomić SI na swoim własnym komputerze, wymagania sklepowe (Minimum 8GB VRAM) są święte, aby zacząć od dobrych podstaw. Mniej niż to, a SI będzie działać ślamazarnie lub zablokuje Twój sprzęt. To czysta matematyka, nie magia, chociaż teraz z Turbo Quant, to może się zmienić na lepsze.
-*   **Tryb Chmury (API Gemini, GPT, etc. tylko jeśli uruchomisz z komendą `--advanced`):** Tutaj akcja się zmienia! Jeśli skonfigurujesz grę do korzystania z usług chmurowych (takich jak Google Gemini lub OpenAI), ciężka praca wykonywana jest na ich serwerach, a nie na Twoim. W tym trybie gra działa płynnie praktycznie na każdym sprzęcie, ponieważ Twoja karta graficzna odpoczywa.
+Za tym projektem wciąż stoję tylko ja, w towarzystwie klawiatury, niepokojących ilości kawy i sztucznej inteligencji, która czasem wygląda, jakby miała własne plany podboju świata.
 
-## Zarządzanie Oczekiwaniami
-Jeśli przyszedłeś, oczekując dopracowanej superprodukcji AAA bez żadnych wad, obawiam się, że jesteś w złym miejscu (na razie). Gra jest na wczesnym etapie, i szczerze mówiąc, tylko odważni, którzy rozumieją i wspierają tego typu eksperymentalne projekty, mają cierpliwość, aby cieszyć się nią teraz.
+Gra przeszła ogromną ewolucję od swoich pierwszych wersji. Wiele mechanik zostało poprawionych, inne zbudowano od podstaw, a niektóre wysłano prosto na cmentarzysko złych pomysłów.
 
-## Gwarancja Satysfakcji
-Jeśli czujesz, że gra jest dla Ciebie za bardzo "surowa" lub Twój sprzęt bardzo cierpi, nikt nie obrazi się, jeśli poprosisz o zwrot. Wręcz przeciwnie, z przyjemnością powitam Cię z powrotem w przyszłości — i tego, że zapłacisz 40 lub 60 USD, gdy gra będzie dopracowana i ukończona 😉—. Aktualna cena to prezent za zaufanie mi na tym etapie.
+Wciąż jest sporo do zrobienia, ale każda aktualizacja przybliża nas do gry, którą zawsze chciałem stworzyć i której kształt pomogliście mi określić.
 
-Mając to na uwadze, moja wdzięczność jest nieskończona dla tych, którzy zdecydują się zostać. Wasze raporty i sugestie są prawdziwym motorem tego projektu. Dzięki Wam gra poprawiła się brutalnie w ciągu kilku tygodni.
+---
 
-**RolemIAster jest tworzony na miarę dla Was.**
+# 🚀 WITAJCIE W QWEN 3.8! NOWY MÓZG, NOWY SILNIK I DOKRĘCONE ŚRUBKI
 
-*Dziękuję za cierpliwość, wsparcie i niech krytycy będą po Waszej stronie!*
+## 🧠 Inteligentniejszy mistrz gry
 
+Zaktualizowałem lokalne generowanie za pomocą sztucznej inteligencji do **Qwen 3.8**, wykonując kolejny krok naprzód względem poprzedniej generacji Qwen 3.5.
 
-*********************************************************************************
-# 📢 AKTUALIZUJEMY DO QWEN 3.5 + TURBO QUANT! NOWY SILNIK, NOWA TECHNOLOGIA, NOWA ERA 🚀
-*********************************************************************************
+Ale sama zmiana modelu i oczekiwanie, że wszystko będzie działać lepiej, byłaby zbyt łatwa. Niestety dla mojego snu tak to nie działa.
 
-🚧 STREFA BUDOWY: LOBOTOMIA ZAKOŃCZONA (I DZIAŁA) 🧠🔧
-Nad czym pracuję?
-Zmieniam silnik gry, i nie jest to łatwe zadanie.
-Do tej pory, za każdym razem, gdy gracze wykonywali turę, system przekazywał SI "górę" zasad o wielkości 15 000 do 20 000 tokenów. W zasadzie było to jak zmuszanie mistrza gry do przeczytania całego podręcznika przed każdym zdaniem. 📚🥵
-Wdrożyłem dwie technologie, które współpracują ze sobą:
+Poprawiłem również sposób, w jaki gra komunikuje się ze sztuczną inteligencją, przekazuje jej zasady, interpretuje jej odpowiedzi i sprawdza, czy opowiadane przez nią wydarzenia mają sens w ramach rozgrywki.
 
-1. 🧠 **TurboQuant — Skompresowana pamięć**
-   - Zintegrowałem technologię Google (prezentowaną na ICLR 2026), która kompresuje pamięć SI do nieomal jednej trzeciej oryginalnego rozmiaru.
-   - Jeśli masz kartę RTX z serii 3000, 4000 lub 5000, gra automatycznie ją wykorzysta.
-   - ⚠️ **WAŻNA UWAGA DOTYCZĄCA KART AMD:** CHOCIAŻ ISTNIEJĄ PRZESŁANKI O DZIAŁANIU TURBO QUANT NA KARTACH AMD/INTEL (VULKAN), W PRAKTYCE POWODUJE TO WIELE BŁĘDÓW I DLATEGO NA RAZIE NIE BĘDZIE WDRAŻANA. MAMY NADZIEJĘ, ŻE SPOŁECZNOŚĆ ZROBI SWOJE I WKRÓTCE POJAWIĄ SIĘ NOWOŚCI.
-   - **Wynik:** SI zapamiętuje więcej, zużywając mniej VRAM. To czysta cyfrowa magia. ✨
+Celem jest, aby nasz mistrz gry lepiej radził sobie z takimi zadaniami, jak:
 
-2. 📖 **Masowy kontekst (+200%)**
-   - Przepisałem algorytm pamięci konwersacyjnej w sposób chirurgiczny: teraz gra odczytuje specyfikacje techniczne każdego modelu i precyzyjnie oblicza, ile zmieści się na Twoim GPU.
-   - Model 9B przechodzi od zapamiętywania ~36 000 słów do ponad ~110 000 na GPU z 16 GB VRAM. 🚀
-   - Dodatkowo, podniosłem limit odpowiedzi z 4096 do 8192 tokenów: dłuższe narracje bez cięć w połowie zdania.
+- 📖 Zachowywanie spójności fabularnej i pamiętanie wcześniejszych wydarzeń.
+- 🌍 Respektowanie klimatu, specyfiki i zasad każdego świata.
+- 🎭 Odgrywanie postaci i tworzenie bardziej naturalnych sytuacji.
+- ⚔️ Prawidłowe stosowanie mechanik walki, umiejętności i zaklęć.
+- 🎒 Zarządzanie ekwipunkiem, wyposażeniem, przedmiotami i ekonomią.
+- 🎲 Respektowanie twoich decyzji bez przejmowania kontroli nad twoją postacią.
 
-Ostateczny wynik: Wyższa prędkość w większości przypadków, długie rozgrywki, które nie gubią wątku, i znacznie bardziej skoncentrowana (i trzeźwa) SI. 🎯
+Krótko mówiąc, ma prowadzić przygodę, a nie wymyślać zasady na nowo, kiedy tylko przyjdzie mu na to ochota.
 
-Nota Rzeczywistości (Zastrzeżenie 🧐):
-Jeśli nawet giganci z Doliny Krzemowej (Gemini, ChatGPT...) czasami widzą różowe słonie, mój lokalny model nie będzie w 100% doskonały. Ale nie jest już "pijanym wujkiem na weselu" — teraz jest kompetentnym Mistrzem Gry z pamięcią prawdziwego słonia. 🐘
+## ⚙️ Modernizacja silnika sztucznej inteligencji
 
-Dziękuję za cierpliwość, podczas gdy dopasowywałem te śrubki! 🛠️✨
-*********************************************************************************
+Zaktualizowałem również technologiczne serce, które umożliwia uruchamianie sztucznej inteligencji bezpośrednio na waszych komputerach.
 
-<!-- source_hash: 1f0f19c3 -->
+Ta aktualizacja wprowadza ulepszenia silnika wnioskowania, zarządzania pamięcią, przetwarzania kontekstu i generowania odpowiedzi.
+
+Najważniejsze nowości:
+
+- **Aktualizacja rdzenia llama.cpp** i jego komponentów do lokalnego uruchamiania.
+- **Lepsze wykorzystanie dostępnej pamięci karty graficznej (VRAM)**.
+- **Optymalizacja przetwarzania instrukcji** przekazywanych sztucznej inteligencji.
+- **Ulepszenia zarządzania oknem kontekstu**, czyli ilością informacji, które AI może przetwarzać jednocześnie.
+- **Generowanie spekulacyjne (MTP)** w zgodnych konfiguracjach — technologia pozwalająca przewidywać i weryfikować kilka fragmentów odpowiedzi, aby przyspieszyć jej generowanie.
+- **Ulepszenia zabezpieczeń przed niekompletnymi odpowiedziami**, a także zapobieganie niepotrzebnemu odrzucaniu przez silnik odpowiedzi, które może wygenerować.
+
+Jednym z moich głównych celów jest nadal skrócenie czasu oczekiwania, szczególnie dla osób korzystających z kart graficznych z mniejszą ilością pamięci.
+
+Bo nie oszukujmy się: czym innym jest sytuacja, w której twoja postać musi czekać trzy dni, aż kowal skończy wykuwać jej miecz, a czym innym to, że ty też musisz tyle czekać. 🔨
+
+## 📚 Mniej biurokracji dla mistrza gry, więcej przygody dla ciebie
+
+Jednym z największych wyzwań RolemIAster jest sprawienie, by stosunkowo niewielka sztuczna inteligencja potrafiła zarządzać złożonością kompletnej gry RPG.
+
+Nie wystarczy poprosić ją o napisanie ładnej historii. Musi rozumieć świat, postacie, ich relacje, zasady, ekwipunek, konsekwencje twoich działań i wiele więcej.
+
+Dlatego poświęciłem mnóstwo pracy na przegląd wewnętrznych instrukcji gry, usunięcie sprzeczności i lepszy podział obowiązków między sztuczną inteligencję a sam silnik gry.
+
+**Filozofia jest prosta: niech AI zajmuje się kreatywnością, a silnik tym, co może obliczyć i sprawdzić z większą precyzją.**
+
+Im mniej okazji damy AI do pomyłek w kwestiach mechanicznych, tym więcej możliwości będzie miała, by skupić się na tym, co naprawdę nas interesuje: tworzeniu dobrej przygody.
+
+---
+
+# 🖥️ Którego modelu sztucznej inteligencji powinienem użyć?
+
+RolemIAster oferuje lokalne modele w różnych rozmiarach, aby dostosować się do możliwości waszego sprzętu.
+
+- **🟢 Qwen 3.8 — 2B:** Najlżejsza opcja. Stawia na niskie zużycie zasobów i szybkość, kosztem mniejszych możliwości rozumowania i rozumienia.
+- **🟡 Qwen 3.8 — 4B:** Opcja pośrednia dla osób szukających równowagi między wydajnością a jakością.
+- **🔵 Qwen 3.8 — 9B:** Polecana opcja, jeśli pozwala na to wasz sprzęt. Zapewnia większe możliwości interpretowania złożonych sytuacji, stosowania się do instrukcji i rozwijania fabuły.
+
+**Największy model nie zawsze będzie najlepszym wyborem dla waszego sprzętu.**
+
+Jeśli wybierzecie model przekraczający możliwości waszej karty graficznej, część pracy trzeba będzie wykonać przy użyciu innych zasobów systemu, co może znacząco wydłużyć czas odpowiedzi.
+
+Mniejszy model działający płynnie może zapewnić znacznie przyjemniejsze wrażenia niż duży model, który ledwo zipie.
+
+## ⚠️ Ważne informacje o sprzęcie
+
+### 🏠 Tryb lokalny — Bez opłat za zapytania i z większą prywatnością
+
+Sztuczna inteligencja działa na waszym komputerze.
+
+Wydajność zależy przede wszystkim od karty graficznej, dostępnej pamięci VRAM, wybranego modelu oraz ilości kontekstu, który musi zostać przetworzony.
+
+Wymagania podane w sklepie Steam pozostają zalecanym punktem odniesienia. Ulepszenia wprowadzone w silniku oraz dostępność mniejszych modeli mają jednak zwiększyć możliwości korzystania z gry na słabszych komputerach.
+
+RolemIAster obsługuje różne technologie przyspieszania:
+
+- **NVIDIA:** przyspieszanie za pomocą CUDA.
+- **AMD i Intel:** przyspieszanie za pomocą Vulkan w zgodnych konfiguracjach.
+
+Nie wszystkie technologie optymalizacji są dostępne na każdej karcie graficznej ani nie zapewniają takich samych rezultatów.
+
+Pamiętaj też, że inne uruchomione programy mogą zużywać pamięć karty graficznej potrzebną grze do prawidłowego działania.
+
+### ☁️ Tryb Cloud — Zewnętrzna sztuczna inteligencja
+
+Jeśli wolisz korzystać z zewnętrznych usług sztucznej inteligencji, takich jak Google Gemini, OpenAI, DeepSeek, Groq lub OpenRouter, możesz skonfigurować je bezpośrednio w panelu ustawień AI w grze.
+
+**Wszystkie opcje konfiguracji sztucznej inteligencji są teraz odblokowane dla wszystkich graczy!** Nie trzeba już używać specjalnych poleceń ani parametrów uruchamiania.
+
+W tym trybie przetwarzanie przez sztuczną inteligencję odbywa się na serwerach dostawcy, co znacznie zmniejsza wymagania wobec lokalnego sprzętu.
+
+Potrzebne będzie połączenie z Internetem oraz skonfigurowanie odpowiednich danych uwierzytelniających. Niektórzy dostawcy mogą naliczać opłaty lub nakładać limity użycia w zależności od wykupionej usługi.
+
+---
+
+# 🤖 Odrobina realizmu
+
+Nawet jeśli nasz mistrz gry bardzo się poprawił, wciąż pozostaje sztuczną inteligencją.
+
+A w przypadku lokalnego uruchamiania mówimy o stosunkowo niewielkich modelach, które muszą działać na domowym komputerze, a nie w centrum danych z tyloma kartami graficznymi, że można by nimi ogrzać całe miasto.
+
+Skoro nawet giganci z Doliny Krzemowej, dysponujący ogromną infrastrukturą, wciąż mają problemy z odróżnieniem rzeczywistości od wyjątkowo przekonującej halucynacji, wyobraź sobie, jak trudne jest sprawienie, by domowy model prowadził kompletną kampanię RPG.
+
+Może się pomylić, błędnie zinterpretować sytuację, zapomnieć jakiś szczegół albo podjąć wątpliwą decyzję fabularną.
+
+Moja praca polega zarówno na poprawianiu jego wydajności, jak i tworzeniu systemu, który ograniczy te błędy, w miarę możliwości je wykryje i nie pozwoli im zrujnować waszej przygody.
+
+**Celem nie jest to, by sztuczna inteligencja napisała za was z góry ustaloną historię, lecz by potrafiła tworzyć ją razem z wami.**
+
+Ta swoboda jest właśnie tym, co wyróżnia RolemIAster, a jednocześnie sprawia, że rozwijanie tego projektu jest piekielnie trudne.
+
+---
+
+# ❤️ Oczekiwania i gwarancja satysfakcji
+
+Jeśli dotarliście aż tutaj, spodziewając się w pełni ukończonej, pozbawionej błędów gry AAA, to jeszcze nie ten etap.
+
+RolemIAster to niezależny, eksperymentalny projekt, który nieustannie się rozwija. Niektóre z jego technologii zmieniają się tak szybko, że rozwiązanie rewolucyjne jeszcze wczoraj dziś może już być archeologiczną skamieliną.
+
+Jeśli uznacie, że gra jest jeszcze dla was zbyt niedopracowana albo że wasz sprzęt nie zapewnia oczekiwanych wrażeń, w pełni zrozumiem, jeśli poprosicie o zwrot zgodnie z zasadami Steam.
+
+Będzie mi miło was powitać ponownie, gdy gra będzie bardziej dopracowana, a wtedy oczywiście zapłacicie 40 albo 60 dolarów, które może kosztować po ukończeniu. 😉
+
+Obecna cena to mój sposób na podziękowanie osobom, które postanowiły zaufać temu projektowi na jego wczesnym etapie.
+
+Wszystkim, którzy wciąż tu są, przesyłają raporty o błędach, dzielą się swoimi przygodami, proponują ulepszenia i znoszą sporadyczne kryzysy egzystencjalne naszego wirtualnego mistrza gry:
+
+**DZIĘKUJĘ.**
+
+Wiele z ulepszeń, z których korzystacie dzisiaj, powstało właśnie dlatego, że ktoś z was zadał sobie trud, by wyjaśnić mi, co działało źle lub jak można to poprawić.
+
+**RolemIAster powstaje z myślą o was, a nie za waszymi plecami.**
+
+A teraz dość już o kartach graficznych, modelach językowych i całej tej technologicznej magii.
+
+Czekają na nas światy do odkrycia, lochy do splądrowania i fatalne decyzje o zupełnie nieprzewidywalnych konsekwencjach.
+
+*Niech kostki będą po waszej stronie, a wasz mistrz gry niech nie wpadnie na pomysł, by znikąd wyczarować smoka w środku karczmy!* 🐉🎲
+
+<!-- source_hash: 81929ee5 -->
